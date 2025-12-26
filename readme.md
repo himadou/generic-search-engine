@@ -224,7 +224,12 @@ curl -X POST http://localhost:8080/query \
 
 curl -X POST http://localhost:8080/query \
   -H "Content-Type: application/json" \
-  -d '{"query": "Quels sont les pouvoirs exerces par les représentants de la masse des obligataires?", "model": "llama3.1:8b", "provider": "ollama"}' | jq
+  -d '{"query": "Quels sont les pouvoirs exerces par les représentants de la masse des obligataires?", "model": "gpt-oss:20b", "provider": "ollama"}' | jq
+
+
+curl -X POST http://localhost:8080/query \
+  -H "Content-Type: application/json" \
+  -d '{"query": "Quels sont les pouvoirs exerces par les représentants de la masse des obligataires?", "model": "gpt:oss:20b", "provider": "ollama"}' | jq
 
 
    

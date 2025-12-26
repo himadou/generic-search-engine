@@ -40,4 +40,3 @@ wheel>=0.40.0
 fastembed==0.7.3
 Jinja2==3.1.6
 Markdown==3.9
-langchain-openai==1.0.1

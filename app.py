@@ -123,127 +123,6 @@ def initialize_embedding_model() -> HuggingFaceEmbeddings:
         logger.error(f"Failed to initialize embedding model: {e}")
         raise
 
-
-
-# def initialize_vector_store(
-#     documents: List[Document], 
-#     embedding_model: HuggingFaceEmbeddings,
-#     retrieval_mode: Literal["default", "sparse", "hybrid"] = "default",
-#     sparse_embedding_model: Optional[FastEmbedSparse] = None,
-#     sparse_vector_name: str = "sparse-text"
-# ) -> Tuple[QdrantClient, QdrantVectorStore]:
-#     """
-#     Initialize Qdrant client and vector store with documents.
-    
-#     Args:
-#         documents: List of documents to index
-#         embedding_model: HuggingFace embedding model for dense vectors
-#         retrieval_mode: Retrieval strategy - "default" (dense), "sparse", or "hybrid"
-#                        Default is "default" which uses standard dense vector retrieval
-#         sparse_embedding_model: Sparse embedding model (optional, auto-created if None for sparse/hybrid modes)
-#         sparse_vector_name: Name for sparse vectors in Qdrant collection (default: "sparse-text")
-    
-#     Returns:
-#         Tuple of (QdrantClient, QdrantVectorStore)
-    
-#     Raises:
-#         ValueError: If retrieval_mode is invalid or configuration is incorrect
-#     """
-#     logger.info(f"Initializing vector store with retrieval mode: {retrieval_mode}")
-#     start_time = time.time()
-    
-#     try:
-#         # Initialize Qdrant client in memory mode
-#         #client = QdrantClient(":memory:")
-#         print(f"\n\nVECTOR_DB_CACHE_DIR: {VECTOR_DB_CACHE_DIR}")
-#         client = QdrantClient(path=VECTOR_DB_CACHE_DIR)
-#         print("Qdrant client details:", client)
-#         print("Client location:", getattr(client, "location", None))
-        
-#         # Configure collection based on retrieval mode
-#         if retrieval_mode in ["sparse", "hybrid"]:
-#             # Create collection with both dense and sparse vector support
-#             logger.info(f"Creating collection with sparse vector support (name: {sparse_vector_name})")
-#             client.create_collection(
-#                 collection_name=COLLECTION_NAME,
-#                 vectors_config=VectorParams(
-#                     size=VECTOR_SIZE,
-#                     distance=Distance.COSINE
-#                 ),
-#                 sparse_vectors_config={
-#                     sparse_vector_name: SparseVectorParams(
-#                         index=SparseIndexParams(
-#                             on_disk=False,
-#                         )
-#                     )
-#                 }
-#             )
-#         else:
-#             # Create collection with only dense vectors (default mode)
-#             logger.info("Creating collection with dense vectors only")
-#             client.create_collection(
-#                 collection_name=COLLECTION_NAME,
-#                 vectors_config=VectorParams(
-#                     size=VECTOR_SIZE,
-#                     distance=Distance.COSINE
-#                 )
-#             )
-        
-#         # Prepare vector store configuration
-#         vector_store_kwargs = {
-#             "client": client,
-#             "collection_name": COLLECTION_NAME,
-#         }
-        
-#         # Configure based on retrieval mode
-#         if retrieval_mode == "sparse":
-#             # For sparse mode, use only sparse embeddings
-#             if sparse_embedding_model is None:
-#                 sparse_embedding_model = FastEmbedSparse(model_name="Qdrant/bm25")
-#                 logger.info("Auto-initialized FastEmbedSparse with BM25 model")
-            
-#             vector_store_kwargs["sparse_embedding"] = sparse_embedding_model
-#             vector_store_kwargs["retrieval_mode"] = RetrievalMode.SPARSE
-#             vector_store_kwargs["sparse_vector_name"] = sparse_vector_name
-#             logger.info("Using SPARSE retrieval mode (keyword-based search)")
-            
-#         elif retrieval_mode == "hybrid":
-#             # For hybrid mode, use both dense and sparse embeddings
-#             if sparse_embedding_model is None:
-#                 sparse_embedding_model = FastEmbedSparse(model_name="Qdrant/bm25")
-#                 logger.info("Auto-initialized FastEmbedSparse with BM25 model")
-            
-#             vector_store_kwargs["embedding"] = embedding_model
-#             vector_store_kwargs["sparse_embedding"] = sparse_embedding_model
-#             vector_store_kwargs["retrieval_mode"] = RetrievalMode.HYBRID
-#             vector_store_kwargs["sparse_vector_name"] = sparse_vector_name
-#             logger.info("Using HYBRID retrieval mode (dense + sparse)")
-            
-#         else:  # default mode
-#             # For default mode, use only dense embeddings
-#             vector_store_kwargs["embedding"] = embedding_model
-#             logger.info("Using DEFAULT retrieval mode (dense vector search)")
-        
-#         vector_store = QdrantVectorStore(**vector_store_kwargs)
-        
-#         # Add documents in batches for better memory management
-#         batch_size = 100
-#         total_docs = len(documents)
-        
-#         for i in range(0, total_docs, batch_size):
-#             batch = documents[i:i + batch_size]
-#             vector_store.add_documents(batch)
-#             logger.info(f"Indexed batch {i//batch_size + 1}/{(total_docs-1)//batch_size + 1}")
-        
-#         init_time = time.time() - start_time
-#         logger.info(f"Vector store initialized with {total_docs} documents in {init_time:.2f}s")
-        
-#         return client, vector_store
-        
-#     except Exception as e:
-#         logger.error(f"Failed to initialize vector store: {e}")
-#         raise
-
 def initialize_vector_store(
     documents: List[Document],
     embedding_model: HuggingFaceEmbeddings,
@@ -336,44 +215,6 @@ def initialize_vector_store(
         logger.error(f"Failed to initialize vector store: {e}")
         raise
 
-
-
-# async def initialize_application():
-#     """Initialize the entire application."""
-#     logger.info("Starting application initialization...")
-#     start_time = time.time()
-    
-#     try:
-#         # Load documents
-#         documents = load_documents_from_json(CHUNCK_FILE)
-#         if not documents:
-#             raise ValueError("No documents loaded")
-        
-#         # Initialize embedding model
-#         embedding_model = initialize_embedding_model()
-        
-#         # Initialize vector store
-#         qdrant_client, vector_store = initialize_vector_store(documents, embedding_model, RETRIEVAL_MODE )
-        
-#         # Update global state
-#         app_state.update({
-#             "initialized": True,
-#             "embedding_model": embedding_model,
-#             "vector_store": vector_store,
-#             "qdrant_client": qdrant_client,
-#             "document_count": len(documents),
-#             "initialization_error": None
-#         })
-        
-#         total_time = time.time() - start_time
-#         logger.info(f"Application initialized successfully in {total_time:.2f}s")
-        
-#     except Exception as e:
-#         error_msg = f"Application initialization failed: {e}"
-#         logger.error(error_msg)
-#         app_state["initialization_error"] = error_msg
-#         raise
-
 async def initialize_application():
     logger.info("Starting application initialization...")
     start_time = time.time()
@@ -382,7 +223,7 @@ async def initialize_application():
         documents = load_documents_from_json(CHUNCK_FILE)
         embedding_model = initialize_embedding_model()
 
-        cache_manager = VectorStoreCacheManager(VECTOR_DB_CACHE_DIR, COLLECTION_NAME)
+        cache_manager = VectorStoreCacheManager(VECTOR_DB_CACHE_DIR, COLLECTION_NAME, chunks_file=CHUNCK_FILE)
         qdrant_client, vector_store = cache_manager.load_or_create(
             documents=documents,
             embedding_model=embedding_model,

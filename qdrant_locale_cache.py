@@ -53,10 +53,11 @@ CACHE_SCHEMA_VERSION = "1.0"
 class VectorStoreCacheManager:
     """Manages persistent Qdrant vector store caching on disk."""
 
-    def __init__(self, cache_dir: str, collection_name: str):
+    def __init__(self, cache_dir: str, collection_name: str, chunks_file: str = None):
         self.cache_dir = os.path.abspath(cache_dir)
         self.collection_name = collection_name
         self.metadata_path = os.path.join(self.cache_dir, CACHE_METADATA_FILE)
+        self.chunks_file = chunks_file
         os.makedirs(self.cache_dir, exist_ok=True)
 
     # ------------------------------------------------------------------
@@ -152,16 +153,12 @@ class VectorStoreCacheManager:
         return client, vector_store
 
     # def _save_to_cache(self, client: QdrantClient, embedding_model):
-    #     """Persist Qdrant client metadata safely."""
-    #     # Ensure Qdrant is in persistent mode
+    #     """Persist metadata and ensure consistency."""
     #     if getattr(client, "location", None) is None:
-    #         raise RuntimeError(
-    #             "QdrantClient must be created with `path=VECTOR_DB_CACHE_DIR` for caching.\n"
-    #             "Example: QdrantClient(path=VECTOR_DB_CACHE_DIR)"
-    #         )
-
-    #     # Let file system flush writes (optional)
-    #     time.sleep(1)
+    #         logger.info("[Cache] ℹ️ Remote Qdrant detected — skipping embedded path validation.")
+    #     else:
+    #         logger.info(f"[Cache] Embedded Qdrant path: {client.location}")
+    #         time.sleep(1)  # small fsync delay
 
     #     metadata = {
     #         "schema_version": CACHE_SCHEMA_VERSION,
@@ -170,7 +167,6 @@ class VectorStoreCacheManager:
     #         "embedding_model": getattr(embedding_model, "model_name", "unknown"),
     #     }
 
-    #     # Compute checksum for data integrity
     #     collection_dir = os.path.join(self.cache_dir, self.collection_name)
     #     checksum = self._compute_dir_checksum(collection_dir)
     #     checksum_path = os.path.join(self.cache_dir, "checksum.txt")
@@ -180,13 +176,11 @@ class VectorStoreCacheManager:
 
     #     metadata["checksum_path"] = checksum_path
 
-    #     # Atomic write
     #     tmp_metadata = self.metadata_path + ".tmp"
     #     with open(tmp_metadata, "w", encoding="utf-8") as f:
     #         json.dump(metadata, f, indent=2)
     #     os.replace(tmp_metadata, self.metadata_path)
 
-    #     print(f"[Cache] ✅ Cache metadata saved to {self.metadata_path}")
 
     def _save_to_cache(self, client: QdrantClient, embedding_model):
         """Persist metadata and ensure consistency."""
@@ -203,6 +197,12 @@ class VectorStoreCacheManager:
             "embedding_model": getattr(embedding_model, "model_name", "unknown"),
         }
 
+        # NEW: Store chunks file metadata
+        if self.chunks_file and os.path.exists(self.chunks_file):
+            metadata["chunks_file"] = self.chunks_file
+            metadata["chunks_mtime"] = os.path.getmtime(self.chunks_file)
+            metadata["chunks_size"] = os.path.getsize(self.chunks_file)
+
         collection_dir = os.path.join(self.cache_dir, self.collection_name)
         checksum = self._compute_dir_checksum(collection_dir)
         checksum_path = os.path.join(self.cache_dir, "checksum.txt")
@@ -216,8 +216,7 @@ class VectorStoreCacheManager:
         with open(tmp_metadata, "w", encoding="utf-8") as f:
             json.dump(metadata, f, indent=2)
         os.replace(tmp_metadata, self.metadata_path)
-
-
+    
 
     def _create_snapshot(self, client: QdrantClient):
         """Optional: create a Qdrant snapshot for durability."""
@@ -238,3 +237,56 @@ class VectorStoreCacheManager:
                     while chunk := f.read(8192):
                         hash_obj.update(chunk)
         return hash_obj.hexdigest()
+
+
+    def _is_cache_valid(self, embedding_model) -> bool:
+        """Check metadata, collection existence, and optional checksum."""
+        try:
+            if not os.path.exists(self.metadata_path):
+                return False
+
+            with open(self.metadata_path, "r", encoding="utf-8") as f:
+                metadata = json.load(f)
+
+            if metadata.get("schema_version") != CACHE_SCHEMA_VERSION:
+                print("[Cache] Schema version mismatch")
+                return False
+
+            if metadata.get("collection_name") != self.collection_name:
+                print("[Cache] Collection name mismatch")
+                return False
+
+            model_name = getattr(embedding_model, "model_name", None)
+            if model_name and metadata.get("embedding_model") != model_name:
+                print("[Cache] Embedding model mismatch")
+                return False
+
+            # NEW: Check if chunks file has changed
+            if self.chunks_file and os.path.exists(self.chunks_file):
+                current_mtime = os.path.getmtime(self.chunks_file)
+                current_size = os.path.getsize(self.chunks_file)
+                
+                if (metadata.get("chunks_mtime") != current_mtime or 
+                    metadata.get("chunks_size") != current_size):
+                    print(f"[Cache] Chunks file changed (mtime or size mismatch)")
+                    return False
+
+            expected_collection_dir = os.path.join(self.cache_dir, self.collection_name)
+            if not os.path.exists(expected_collection_dir):
+                print("[Cache] Collection directory missing")
+                return False
+
+            checksum_path = metadata.get("checksum_path")
+            if checksum_path and os.path.exists(checksum_path):
+                with open(checksum_path, "r") as cf:
+                    expected_hash = cf.read().strip()
+                actual_hash = self._compute_dir_checksum(expected_collection_dir)
+                if expected_hash != actual_hash:
+                    print("[Cache] Checksum mismatch")
+                    return False
+
+            return True
+
+        except Exception as e:
+            print(f"[Cache] Validation error: {e}")
+            return False
