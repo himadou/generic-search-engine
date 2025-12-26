@@ -1,0 +1,818 @@
+[
+  {
+    "page_content": "## Article: Art. 446., Chapitre II.: Des effets de la faillite, LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE Ier.: De la faillite, Acte: Code de commerce\n\nTous autres paiements faits par le débiteur pour dettes échues, et tous autres actes à titre onéreux par lui passés après la cessation de ses paiements et avant le jugement déclaratif, pourront être annulés, si, de la part de ceux qui ont reçu du débiteur ou qui ont traité avec lui, ils ont eu lieu avec connaissance de la cessation de paiement.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_446",
+          "num": "Art. 446."
+        },
+        "chapter": {
+          "num": "Chapitre II.",
+          "heading": "Des effets de la faillite"
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE Ier.",
+          "heading": "De la faillite"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_446",
+      "keywords": [
+        "Paiement",
+        "Nullité",
+        "Cessation de paiement",
+        "Annulation"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "638659d7-c34e-4f95-be04-fb7879c595c5",
+      "chunking": {
+        "token_count": 92,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 77,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-78",
+      "_id": "e380b50519d74d3eb430e51a58f204c9",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 445., Chapitre II.: Des effets de la faillite, LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE Ier.: De la faillite, Acte: Code de commerce\n\nSont nuls et sans effet, relativement à la masse, lorsqu’ils auront été faits par le débiteur depuis l’époque déterminée par le tribunal comme étant celle de la cessation de ses paiements ou dans les dix jours qui auront précédé cette époque :\n  1. Tous actes translatifs de propriété mobilière ou immobilière à titre gratuit, ainsi que les actes, opérations ou contrats commutatifs ou à titre onéreux, si la valeur de ce qui a été donné par le failli dépasse notablement celle de ce qu’il a reçu en retour ;\n  2. Tous paiements, soit en espèces, soit par transport, vente, compensation ou autrement pour dettes non échues et pour dettes échues, tous paiements faits autrement qu’en espèces ou effets de commerce ;\n  3. Toute hypothèque conventionnelle ou judiciaire et tous droits d’antichrèse ou de gage constitués sur les biens du débiteur pour dettes antérieurement contractées.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_445",
+          "num": "Art. 445."
+        },
+        "chapter": {
+          "num": "Chapitre II.",
+          "heading": "Des effets de la faillite"
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE Ier.",
+          "heading": "De la faillite"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_445",
+      "keywords": [
+        "Paiement",
+        "Nullité",
+        "Hypothèque",
+        "Gage",
+        "Cessation de paiement",
+        "Antichrèse"
+      ],
+      "references": [
+        {
+          "reference_text": "L. 7 août 2023",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2023/08/07/a521/jo"
+        }
+      ],
+      "dateApplicability": "2023-11-01",
+      "uuid": "090a5062-56cc-4bec-b318-7944cedb9f8e",
+      "chunking": {
+        "token_count": 229,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 76,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-77",
+      "_id": "9c5f3600885b49f9a74ad1e80d70ea0b",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 613., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\nEn cas de faillite du débiteur, dans les six mois qui suivront l'expiration du sursis, l'époque de cessation de paiement, par dérogation à l'article 442, remontera, de plein droit, au jour de la demande de sursis.\nIndépendamment de la nullité prononcée par l'article 445, sont nuls et sans effet tous les actes faits par le débiteur, sans l'autorisation des commissaires surveillants, dans les cas où cette autorisation est requise.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_613",
+          "num": "Art. 613."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_613",
+      "keywords": [
+        "Sursis",
+        "Paiement",
+        "Cessation de paiement"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "d6ecee00-b2a3-45dc-a492-9e2e12314734",
+      "chunking": {
+        "token_count": 125,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 223,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-224",
+      "_id": "6be625d2a3dc4de7bc21130e880ee7c0",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 602., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\nLes experts vérificateurs et les commissaires surveillants sont choisis parmi les personnes domiciliées dans l'arrondissement. Avant d'entrer en fonctions, les experts vérificateurs prêteront, entre les mains du juge-commissaire, le serment de bien et fidèlement remplir leur mission. Les commissaires surveillants prêteront le même serment entre les mains du président du tribunal d’arrondissement siégeant en matière commerciale.\nLeurs honoraires seront taxés par le tribunal d’arrondissement siégeant en matière commerciale, d'après la nature et l'importance des affaires du débiteur. Ils seront, ainsi que les déboursés, payés par privilège. Les créanciers du débiteur, qui auront été nommés commissaires, n'auront pas droit à des honoraires.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_602",
+          "num": "Art. 602."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_602",
+      "keywords": [
+        "Sursis",
+        "Paiement",
+        "Honoraires"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "a9eae476-5fc4-46ff-9e40-192ea3ac40b0",
+      "chunking": {
+        "token_count": 210,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 212,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-213",
+      "_id": "1eeba0d64c1c4ba0a2aae1feba7aafc3",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 449., Chapitre II.: Des effets de la faillite, LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE Ier.: De la faillite, Acte: Code de commerce\n\nDans le cas où des lettres de change auraient été payées après l'époque fixée comme étant celle de la cessation de paiement et avant le jugement déclaratif de la faillite, l'action en rapport ne pourra être intentée que contre celui pour le compte duquel la lettre de change aura été fournie; s'il s'agit d'un billet à ordre, l'action ne pourra être exercée que contre le premier endosseur.\nDans l'un et l'autre cas, la preuve que celui à qui on demande le rapport avait connaissance de la cessation de paiement à l'époque de l'émission du titre, devra être fournie.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_449",
+          "num": "Art. 449."
+        },
+        "chapter": {
+          "num": "Chapitre II.",
+          "heading": "Des effets de la faillite"
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE Ier.",
+          "heading": "De la faillite"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_449",
+      "keywords": [
+        "Lettre de change",
+        "Endosseur",
+        "Cessation de paiement",
+        "Billet à ordre"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "981ea894-2f8e-49f1-91ab-2000252fc2b2",
+      "chunking": {
+        "token_count": 152,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 80,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-81",
+      "_id": "5e1c0c0a7cde41418e7d1f2d8fb062e6",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 1760-3., Chapitre VI: Rapport consolidé sur les paiements effectués au profit de gouvernements, Titre XVII: Des comptes consolidés, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nUn paiement, qu’il s’agisse d’un versement individuel ou d’une série de paiements liés, ne doit pas être déclaré dans le rapport si son montant est inférieur à 100 000 euros au cours d’un exercice. Le rapport contient, pour les activités décrites à l’article 1760-1, points 1° et 2°, et pour l’exercice concerné, les informations suivantes :\n  1. le montant total des paiements effectués au profit de chaque gouvernement ;\n  2. le montant total par type de paiements prévu à l’article 1760-1, point 5°, lettres a) à g), des paiements effectués au profit de chaque gouvernement ;\n  3. lorsque ces paiements ont été imputés à un projet spécifique, le montant total par type de paiements prévu à l’article 1760-1, point 5°, lettres a) à g), des paiements effectués pour chacun de ces projets et le montant total des paiements correspondant à chaque projet. Les paiements effectués par les entreprises au regard des obligations imposées au niveau de l’entité peuvent être déclarés au niveau de l’entité plutôt qu’au niveau du projet. Lorsque des paiements en nature sont effectués au profit d’un gouvernement, ils sont déclarés en valeur et, le cas échéant, en volume. Des notes d’accompagnement sont fournies pour expliquer comment leur valeur a été établie.\nLa déclaration des paiements visée au présent article reflète la substance du paiement ou de l’activité concernés, plutôt que leur forme. Les paiements et les activités ne peuvent être artificiellement scindés ou regroupés pour échapper à l’application du présent chapitre.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "num": "Art. 1760-3."
+        },
+        "chapter": {
+          "num": "Chapitre VI",
+          "heading": "Rapport consolidé sur les paiements effectués au profit de gouvernements"
+        },
+        "title": {
+          "num": "Titre XVII",
+          "heading": "Des comptes consolidés"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "title",
+        "attachment"
+      ],
+      "act": {
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [],
+      "uuid": "af819671-7949-4280-bc8d-9e0e2738e9e3",
+      "chunking": {
+        "token_count": 386,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 681,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-682",
+      "_id": "acad84af68234a3db83517fe9c098f11",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 604., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\nPendant la durée du sursis, aucune voie d'exécution ne peut être employée contre la personne ou les biens du débiteur. La contrainte par corps ou les saisies pratiquées avant le sursis demeureront en état, mais le tribunal pourra, selon les circonstances, en accorder mainlevée, après avoir entendu le débiteur, le créancier et les commissaires surveillants. Le sursis ne suspend pas le cours des actions intentées ni l'exercice d'actions nouvelles contre le débiteur, à moins que ces actions n'aient pour objet la demande de paiement d'une créance non contestée. Toutefois, il ne pourra être pris, pendant la durée du sursis provisoire et définitif, aucune inscription hypothécaire sur les immeubles du débiteur, en vertu de jugements rendus durant les mêmes périodes.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_604",
+          "num": "Art. 604."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_604",
+      "keywords": [
+        "Voies d'exécution",
+        "Sursis",
+        "Paiement",
+        "Contrainte par corps"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "d7865571-4411-4cd8-ad77-c8871f53c2a2",
+      "chunking": {
+        "token_count": 201,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 214,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-215",
+      "_id": "1e643c01876d4f7ab6a3d051743f2421",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 437., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), Dispositions générales., Acte: Code de commerce\n\nTout commerçant qui cesse ses paiements et dont le crédit se trouve ébranlé est en état de faillite. Celui qui n'exerce plus le commerce peut être déclaré en faillite, si la cessation de ses paiements remonte à une époque où il était encore commerçant.\nLa faillite d'un commerçant peut être déclarée après son décès, lorsqu'il est mort en état de cessation de paiement.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_437",
+          "num": "Art. 437."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "heading": "Dispositions générales."
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_437",
+      "keywords": [
+        "Faillite",
+        "Décès",
+        "Commerçants",
+        "Cessation de paiement"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "0d4cb375-7fb5-4218-8c6d-911b23d06bc7",
+      "chunking": {
+        "token_count": 102,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 65,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-66",
+      "_id": "80450fd8e79d49dc968b0b08cc37d112",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 450., Chapitre II.: Des effets de la faillite, LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE Ier.: De la faillite, Acte: Code de commerce\n\nLe jugement déclaratif de la faillite rend exigible, à l'égard du failli, les dettes passives non échues: si le failli est le souscripteur d'un billet à ordre, l'accepteur d'une lettre de change, ou le tireur à défaut d'acceptation, les autres obligés seront tenus de donner caution pour le paiement à l'échéance, s'ils n'aiment mieux payer immédiatement.\nToutefois, les dettes non échues et ne portant pas intérêt, dont le terme serait éloigné de plus d'une année, ne seront admises au passif que sous déduction de l'intérêt légal calculé depuis le jugement déclaratif jusqu'à l'échéance. En cas de paiement immédiat par l'un des co-obligés d'un billet à ordre ou d'une lettre de change non échue et ne portant pas intérêt, il sera fait sous déduction de l'intérêt légal pour le temps qui reste jusqu'à l'expiration du terme.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_450",
+          "num": "Art. 450."
+        },
+        "chapter": {
+          "num": "Chapitre II.",
+          "heading": "Des effets de la faillite"
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE Ier.",
+          "heading": "De la faillite"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_450",
+      "keywords": [
+        "Tireur",
+        "Terme",
+        "Souscripteur",
+        "Lettre de change",
+        "Caution",
+        "Billet à ordre",
+        "Accepteur"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "116d484d-5030-4151-b55b-89af5997da47",
+      "chunking": {
+        "token_count": 241,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 81,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-82",
+      "_id": "1c8219aae216488b9a7046c8d92dd075",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 597., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\n( Arr. g.-d. 4 octobre 1934) Au jour indiqué, le juge-commissaire fera son rapport au tribunal en présence des créanciers ou de leurs fondés de pouvoirs. Les créanciers ou leurs fondés de pouvoirs seront entendus contradictoirement avec le débiteur; ils déclareront individuellement le montant de leurs créances et s'ils adhèrent ou n'adhèrent pas à la demande. Tout créancier peut valablement faire par écrit la déclaration de sa créance accompagnée de son vote; cette déclaration doit parvenir au greffe avant le jour de l'assemblée des créanciers. Il sera dressé du tout un procès-verbal détaillé, auquel seront annexées les pièces qui auraient été produites tant par les créanciers que par les débiteurs. Le tribunal y joindra son avis motivé.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_597",
+          "num": "Art. 597."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_597",
+      "keywords": [
+        "Sursis",
+        "Paiement",
+        "Fondé de pouvoir"
+      ],
+      "references": [
+        {
+          "reference_text": "Arr. g.-d. 4 octobre 1934",
+          "link": "https://legilux.public.lu/eli/etat/leg/agd/1934/10/04/n1/jo"
+        }
+      ],
+      "dateApplicability": "2015-08-01",
+      "uuid": "88e18b0e-be2f-42c1-84d0-e01f2ef21164",
+      "chunking": {
+        "token_count": 221,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 207,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-208",
+      "_id": "b14a613281224a88a71c62b746ecf2ca",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 441., Chapitre Ier.: De l'aveu, de la déclaration de la faillite et de la cessation de paiement, LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE Ier.: De la faillite, Acte: Code de commerce\n\nLe failli joindra à son aveu:\n  1. le bilan de ses affaires ou une note indiquant les motifs qui l'empêcheraient de le déposer;\n  2. (L. 19 décembre 2002) les livres prescrits par les articles 9 à 11 du Code de commerce; ces registres seront arrêtés par le greffier, qui constatera l'état où ils se trouvent. Le bilan contiendra l'énumération et l'évaluation de tous les biens mobiliers et immobiliers du débiteur, l'état des dettes actives et passives, le tableau des profits et des pertes, le tableau des dépenses; il devra être certifié véritable, daté et signé par le débiteur. Le greffier certifiera au bas de l'aveu du failli et des pièces y annexées la date de leur remise au greffe, et en délivrera récépissé, s'il en est requis. La remise au greffe de toutes autres pièces concernant la faillite sera constatée de la même manière, sans qu'il soit nécessaire d'en dresser aucun autre acte de dépôt.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_441",
+          "num": "Art. 441."
+        },
+        "chapter": {
+          "num": "Chapitre Ier.",
+          "heading": "De l'aveu, de la déclaration de la faillite et de la cessation de paiement"
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE Ier.",
+          "heading": "De la faillite"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_441",
+      "keywords": [
+        "Greffe",
+        "Bilan",
+        "Aveu"
+      ],
+      "references": [
+        {
+          "reference_text": "L. 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        },
+        {
+          "reference_text": "articles 9 à 11 du Code de commerce",
+          "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/art_9_10_11"
+        }
+      ],
+      "dateApplicability": "2015-08-01",
+      "uuid": "342775df-6df6-49de-b87f-7b16f11b2817",
+      "chunking": {
+        "token_count": 270,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 69,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-70",
+      "_id": "6ca20d9888a247b6b4b6c5a20bd5cedf",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 444., Chapitre II.: Des effets de la faillite, LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE Ier.: De la faillite, Acte: Code de commerce\n\nLe failli, à compter du jugement déclaratif de la faillite, est dessaisi de plein droit de l'administration de tous ses biens, même de ceux qui peuvent lui échoir tant qu'il est en état de faillite.\nTous paiements, opérations et actes faits par le failli, et tous paiements faits au failli depuis ce jugement sont nuls de droit.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_444",
+          "num": "Art. 444."
+        },
+        "chapter": {
+          "num": "Chapitre II.",
+          "heading": "Des effets de la faillite"
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE Ier.",
+          "heading": "De la faillite"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_444",
+      "keywords": [
+        "Paiement",
+        "Nullité",
+        "Dessaisissement",
+        "Administration"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "7efc70e0-234f-4dfb-9dc9-591b8137b250",
+      "chunking": {
+        "token_count": 88,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 72,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-73",
+      "_id": "f5e185f2f079438d81bd6df6711fe1a8",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 603., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\nLe paiement des créances existant au moment de la demande ne peut être fait, pendant la durée du sursis, qu'à tous les créanciers proportionnellement à leurs créances. Lorsqu'il y aura des créances contestées, il sera procédé comme il est dit à l'article 562 du présent code. Le débiteur ne pourra, sans l'autorisation des commissaires surveillants, aliéner, engager ou hypothéquer ses biens, meubles ou immeubles, plaider, transiger, emprunter, recevoir aucune somme, faire aucun paiement, ni se livrer à aucun acte d'administration. En cas d'opposition, il sera statué par le tribunal d’arrondissement siégeant en matière commerciale.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_603",
+          "num": "Art. 603."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_603",
+      "keywords": [
+        "Transaction",
+        "Sursis",
+        "Paiement",
+        "Opposition"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "04ebe3bf-d9d5-4ed7-a966-ecfe454bb0f8",
+      "chunking": {
+        "token_count": 182,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 213,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-214",
+      "_id": "8610e71ca4924eebba72b7bb2d485fd4",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 607., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\nLa révocation du sursis pourra être demandée par un ou plusieurs créanciers ou par les commissaires surveillants, si le débiteur s'est rendu coupable de dol ou de mauvaise foi, s'il a contrevenu à l'article 603, ou s'il apparaît que son actif n'offre plus de ressources suffisantes pour payer intégralement toutes ses dettes. La demande de révocation sera adressée au tribunal d’arrondissement siégeant en matière commerciale, qui, après avoir entendu le débiteur, statuera, s'il s'agit d'un sursis provisoire, ou émettra son avis, s'il s'agit d'un sursis définitif.\nTout arrêt ou jugement portant révocation de sursis sera publié et affiché de la manière et dans les lieux prescrits par l'article 601.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_607",
+          "num": "Art. 607."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_607",
+      "keywords": [
+        "Sursis",
+        "Publication",
+        "Paiement",
+        "Affiche"
+      ],
+      "references": [],
+      "dateApplicability": "2015-08-01",
+      "uuid": "4dfe0a8e-b8dc-4153-bb0e-ed75378f719d",
+      "chunking": {
+        "token_count": 200,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 217,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-218",
+      "_id": "6573ca1be0514408a04ff5eafd85fa84",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 593., LIVRE III.: Des faillites et de la réhabilitation (L. 7 août 2023), TITRE IV.: Des sursis de paiement, Acte: Code de commerce\n\n( Arr. g.-d. 4 octobre 1934) Le sursis de paiement n'est accordé qu'au commerçant qui, par suite d'événements extraordinaires et imprévus, est contraint de cesser temporairement ses paiements, mais qui, d'après son bilan dûment vérifié, a des biens ou moyens suffisants pour satisfaire tous ses créanciers en principal et intérêts. Le sursis de paiement pourra également être accordé si la situation du commerçant, bien que actuellement déficitaire, renferme des éléments sérieux de rétablissement de l'équilibre entre l'actif et le passif. En cas de décès d'un commerçant, le sursis au paiement de ses dettes pourra être accordé à ses héritiers bénéficiaires, pour les causes et dans les conditions déterminées au paragraphe précédent.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "id": "art_593",
+          "num": "Art. 593."
+        },
+        "book": {
+          "num": "LIVRE III.",
+          "heading": "Des faillites et de la réhabilitation (L. 7 août 2023)"
+        },
+        "title": {
+          "num": "TITRE IV.",
+          "heading": "Des sursis de paiement"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "book",
+        "title"
+      ],
+      "act": {
+        "name": "Code de commerce",
+        "dateApplicability": "2023-11-01",
+        "publicationDate": "2016-01-01",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_593",
+      "keywords": [
+        "Sursis",
+        "Paiement",
+        "Bilan"
+      ],
+      "references": [
+        {
+          "reference_text": "Arr. g.-d. 4 octobre 1934",
+          "link": "https://legilux.public.lu/eli/etat/leg/agd/1934/10/04/n1/jo"
+        }
+      ],
+      "dateApplicability": "2015-08-01",
+      "uuid": "3cfefae5-d6fb-4eb3-a145-18556da1b4c3",
+      "chunking": {
+        "token_count": 208,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 203,
+      "doc_id": "cc20231101",
+      "chunk_id": "cc20231101-204",
+      "_id": "e0dfd4a83ee74c8b98e1d7b00b848af2",
+      "_collection_name": "documents"
+    }
+  }
+]

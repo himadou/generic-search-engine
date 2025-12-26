@@ -1,0 +1,13 @@
+{
+  "chunck_file": "domains/legal/data/chunks.json",
+  "embedding_model": "intfloat/multilingual-e5-large",
+  "embedding_model_provider": "huggingface",
+  "collection_name": "documents",
+  "vector_size": 1024,
+  "model_cache_dir": "/app/model_cache",
+  "vectore_db_cache_dir": "/app/bmi_vectore_db_cache",
+  "user_prompt_file": "domains/legal/prompts/legal_user_prompt.md",
+  "system_prompt_file": "domains/legal/prompts/legal_system_prompt.md",
+  "llm_chunk_name": "Source",
+  "retrieval_mode": "hybrid"
+}

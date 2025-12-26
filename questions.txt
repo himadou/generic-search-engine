@@ -1,0 +1,102 @@
+Working query
+Quelle type de societe la loi reconnait comme personnalité juridique?
+Quelle type de sociétés commerciales sont dotées de la personnalité juridique?
+
+---------------
+🔹 1. Sociétés commerciales
+Constitution, fonctionnement, gouvernance
+
+Quelles sont les différences pratiques entre une Sàrl et une SA ?
+
+Quelles mentions sont obligatoires dans les statuts d'une société ?
+
+Quels sont les pouvoirs respectifs du conseil d’administration et de l’assemblée générale ?
+
+Dans quels cas une Sàrl peut-elle avoir un commissaire aux comptes ou un réviseur d'entreprises ?
+
+Quels sont les seuils déclenchant la consolidation ou l’audit obligatoire ?
+
+🔹 2. Tenue des registres & obligations comptables
+Quels sont les délais de dépôt des comptes annuels au RCS ?
+
+Quelles sont les sanctions en cas de non-dépôt des comptes ?
+
+Une société peut-elle tenir ses comptes en devise étrangère ?
+
+Quelle est la durée légale de conservation des documents comptables et des livres sociaux ?
+
+🔹 3. Actes de commerce et commerçants
+Quelles sont les activités considérées comme actes de commerce ?
+
+Quelles conditions faut-il remplir pour être commerçant au Luxembourg ?
+
+Une société civile peut-elle accomplir des actes de commerce de manière habituelle ?
+
+Un particulier est-il commerçant dès la conclusion d’un bail commercial ?
+
+🔹 4. Registre de commerce et des sociétés (RCS)
+Quelles sont les formalités à accomplir pour l’immatriculation d’une société ?
+
+Quels événements doivent être publiés au RCS ?
+
+Quelle est la différence entre publication au RCS et au Recueil électronique des sociétés et associations (RESA) ?
+
+🔹 5. Procédures collectives
+Quand peut-on déclarer une société en faillite ?
+
+Quelles sont les conditions du redressement judiciaire par gestion contrôlée ?
+
+Quelle est la responsabilité du gérant en cas de poursuite d’activité malgré cessation des paiements ?
+
+Quels sont les effets de la faillite sur les contrats en cours ?
+
+🔹 6. Contrats commerciaux
+Quelle est la valeur juridique d’un contrat non écrit entre commerçants ?
+
+Les conditions générales prévalent-elles sur les conditions particulières ?
+
+Quelles règles s’appliquent à la clause de réserve de propriété ?
+
+Peut-on se prévaloir de la prescription commerciale abrégée de 10 ans (ou 5 ans selon les cas) ?
+
+🔹 7. Responsabilité des dirigeants
+Dans quels cas un dirigeant peut-il être tenu personnellement responsable ?
+
+La simple négligence du gérant peut-elle suffire à engager sa responsabilité ?
+
+Quelles sont les sanctions en cas de faillite frauduleuse ou de gestion fautive ?
+
+🔹 8. Transfert de parts ou d’actions
+Quelle est la procédure pour céder des parts sociales dans une Sàrl ?
+
+Faut-il l’agrément des associés pour céder les parts ?
+
+Comment s’organise le droit de préemption dans une SA ou une SCA ?
+
+🔹 9. Répartition des bénéfices
+Qui décide de l’affectation du résultat ?
+
+La distribution des dividendes est-elle obligatoire ?
+
+Peut-on distribuer des dividendes intermédiaires dans une SA ou une Sàrl ?
+
+🔹 10. Dispositions générales et conflits de lois
+Quelle est la loi applicable en cas de litige entre associés ?
+
+Le droit luxembourgeois reconnaît-il les conventions d’arbitrage entre sociétés ?
+
+Quelle est la valeur des usages commerciaux locaux (lex mercatoria) au Luxembourg ?
+
+
+
+
+
+
+curl -X POST "http://localhost:8070/query/collections/legal-ai/embedding/allMiniLML6v2" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Quelles mentions sont obligatoires dans les statuts d une société ?",
+    "model": "llama3.1:8b",
+    "provider": "ollama"
+  }' | jq
+

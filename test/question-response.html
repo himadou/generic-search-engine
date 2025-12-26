@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q&A Viewer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .upload-section {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .upload-label {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .upload-label:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        #fileInput {
+            display: none;
+        }
+
+        .file-name {
+            margin-top: 15px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .qa-list {
+            display: none;
+        }
+
+        .qa-item {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .qa-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .question {
+            font-size: 18px;
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .question::before {
+            content: "Q: ";
+            font-weight: 700;
+        }
+
+        .response {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.7;
+            padding-left: 20px;
+            border-left: 3px solid #667eea;
+        }
+
+        .response::before {
+            content: "A: ";
+            font-weight: 600;
+            color: #764ba2;
+        }
+
+        .error {
+            background: #ff6b6b;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .count {
+            text-align: center;
+            color: white;
+            margin-bottom: 20px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .upload-section {
+                padding: 30px 20px;
+            }
+
+            .qa-item {
+                padding: 20px;
+            }
+
+            .question {
+                font-size: 16px;
+            }
+
+            .response {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Q&A Viewer</h1>
+        
+        <div class="upload-section">
+            <label for="fileInput" class="upload-label">
+                Choose JSON File
+            </label>
+            <input type="file" id="fileInput" accept=".json">
+            <div class="file-name" id="fileName"></div>
+            <div class="error" id="error"></div>
+        </div>
+
+        <div class="count" id="count"></div>
+        <div class="qa-list" id="qaList"></div>
+    </div>
+
+    <script>
+        const fileInput = document.getElementById('fileInput');
+        const fileName = document.getElementById('fileName');
+        const qaList = document.getElementById('qaList');
+        const errorDiv = document.getElementById('error');
+        const countDiv = document.getElementById('count');
+
+        fileInput.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            
+            if (!file) return;
+
+            fileName.textContent = `Selected: ${file.name}`;
+            errorDiv.style.display = 'none';
+            qaList.style.display = 'none';
+            qaList.innerHTML = '';
+
+            const reader = new FileReader();
+
+            reader.onload = function(event) {
+                try {
+                    const data = JSON.parse(event.target.result);
+                    
+                    if (!Array.isArray(data)) {
+                        throw new Error('JSON must contain an array');
+                    }
+
+                    if (data.length === 0) {
+                        throw new Error('JSON array is empty');
+                    }
+
+                    displayQA(data);
+                } catch (err) {
+                    errorDiv.textContent = `Error: ${err.message}`;
+                    errorDiv.style.display = 'block';
+                }
+            };
+
+            reader.onerror = function() {
+                errorDiv.textContent = 'Error reading file';
+                errorDiv.style.display = 'block';
+            };
+
+            reader.readAsText(file);
+        });
+
+        function displayQA(data) {
+            countDiv.textContent = `Showing ${data.length} Q&A pair${data.length !== 1 ? 's' : ''}`;
+            
+            data.forEach((item, index) => {
+                const qaItem = document.createElement('div');
+                qaItem.className = 'qa-item';
+                
+                const question = document.createElement('div');
+                question.className = 'question';
+                question.textContent = item.question || 'No question provided';
+                
+                const response = document.createElement('div');
+                response.className = 'response';
+                response.textContent = item.response || 'No response provided';
+                
+                qaItem.appendChild(question);
+                qaItem.appendChild(response);
+                qaList.appendChild(qaItem);
+            });
+
+            qaList.style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+
+
+To allow the docker image to access Qdrant
+sudo docker run --network="host" your_image
+
+--------------Remote command----------
+https://services.demsforall.com/localsearch
+
+Uplode files:
+curl -X POST "https://services.demsforall.com/localsearch/upload/collections/docs/embedding/all-MiniLM-L6-v2" \
+  -F "files=@EN-GDE-DEMS 4.3- UserGuide-V1.pdf" \
+  -F "files=@GDE-DEMS 4.3.x _ Technical Guide V3.pdf" \
+  -F "files=@Context terms" \
+  -F "files=@DEMS - Technical Guide -  HELM CHART.docx" \
+  -F "files=@GDE Roadmap 2020.pptx" \ 
+  -F "files=@industry_sic.csv"  \
+  -F "files=@new_to_do.xlsx" \
+  -F "files=@RAG New knowledge.md"  \
+  -F "files=@AGENT 6.0 User Guide V3.pdf"
+
+
+  curl -X POST "https://services.demsforall.com/localsearch/upload/collections/docs/embedding/all-MiniLM-L6-v2" \
+  -F "files=@industry_sic.csv"  \
+  -F "files=@new_to_do.xlsx" \
+  -F "files=@RAG New knowledge.md"  \
+  -F "files=@AGENT 6.0 User Guide V3.pdf"
+
+Index remote collection:
+
+curl -X POST "https://services.demsforall.com/localsearch/index/collections/docs/embedding/all-MiniLM-L6-v2" \
+  -H "Content-Type: application/json"
+
+
+Query:
+
+curl -X POST "https://services.demsforall.com/localsearch/agent/collections/docs/embedding/all-MiniLM-L6-v2" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Können Sie mir die Polarisierung durch Hierarchie im Detail erklären?",
+    "model": "llama3.1:8b",
+    "provider": "ollama"
+  }' | jq
+
+
+Delete index:
+
+curl -X DELETE "https://services.demsforall.com/localsearch/delete/collections/docs/embedding/all-MiniLM-L6-v2"
+
+--------------
+Upload
+
+curl -v -X POST "http://localhost:8070/upload/collections/legal-ai/embedding/allMiniLML6v2" \
+  -F "files=@eli-etat-leg-code-commerce-20160101-fr-pdf.pdf" \
+  -F "files=@eli-etat-leg-rgd-2017-12-05-a1066-jo-fr-pdfa.pdf"
+
+curl -X POST "http://localhost:8070/upload/collections/docs/embedding/all-MiniLM-L6-v2" \ 
+  -F "files=@new_to_do.xlsx" \
+  -F "files=@RAG New knowledge.md"  \
+  -F "files=@AGENT 6.0 User Guide V3.pdf"
+
+Index 
+
+curl -X POST "http://localhost:8070/index/collections/legal-ai/embedding/allMiniLML6v2"  -H "Content-Type: application/json"
+
+Query:
+- Quelles sont les différences pratiques entre une Sàrl et une SA ?
+- Quelles mentions sont obligatoires dans les statuts d'une société ?
+
+curl -X POST "http://localhost:8070/agent/collections/legal-ai/embedding/allMiniLML6v2" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Quelles mentions sont obligatoires dans les statuts d une société ?",
+    "model": "llama3.1:8b",
+    "provider": "ollama"
+  }' | jq
+
+
+curl -X POST "http://localhost:8070/agent/collections/legal-ai/embedding/allMiniLML6v2" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Quelles mentions sont obligatoires dans les statuts d une société ?",
+    "model": "llama3.1:8b",
+    "provider": "ollama"
+  }' | jq  
+
+
+Delete index:
+
+curl -X DELETE "http://localhost:8070/delete/collections/legal-ai/embedding/allMiniLML6v2"
+
+--------------old----------
+Upload file
+curl -X POST "http://localhost:8070/upload_documents" \
+  -F "sub_path=hima2" \
+  -F "files=@EN-GDE-DEMS 4.3- UserGuide-V1.pdf" \
+  -F "files=@DEMS - Technical Guide -  HELM CHART.docx"\
+  -F "files=@new_to_do.xlsx" \
+  -F "files=@industry_sic.csv"\
+  -F "files=@GDE Roadmap 2020.pptx" \
+  -F "files=@RAG New knowledge.md"\
+  -F "files=@Context terms"  
+
+
+
+
+index
+
+curl -X POST "http://localhost:8070/index_documents" \
+  -F "sub_path=dems2" \
+  -F "index_name=dems2_index" \
+  -F "embedding_model=bge-small-en"
+
+Qdrant install
+sudo docker run -p 6333:6333 -p 6334:6334 \
+    -v "$(pwd)/qdrant_storage:/qdrant/storage:z" \
+    qdrant/qdrant
+
+
+curl -X DELETE http://localhost:8070/delete_index \
+  -F "index_name=my_index"
+
+query
+curl -G http://localhost:8070/rag-query \
+  --data-urlencode "index_name=dems2_index" \
+  --data-urlencode "query=How to polarize with DEMS?" \
+  --data-urlencode "embedding_model=bge-small-en" \
+  --data-urlencode "top_k=5"
+
+
+
+
+curl -X POST http://localhost:8070/rag-query \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "How to polarize in DEMS?",
+    "model": "llama3",
+    "provider": "ollama",
+    "embedding_model": "bge-small-en",
+    "index_name": "dems2_index"
+}'
+
+
+curl -X POST http://localhost:8070/rag-query \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "How to polarize in DEMS?",
+    "model": "mistral:instruct",
+    "provider": "ollama",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "index_name": "dems_index"
+}' | jq
+
+------------------------
+
+curl -X POST "http://localhost:8070/index_documents" \
+  -F "sub_path=dems2" \
+  -F "index_name=dems_index" \
+  -F "embedding_model=BAAI/bge-m3"
+-----------
+
+curl -X POST "http://localhost:8070/enhanced-rag-query" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "How to polarize in DEMS?",
+    "model": "llama3.1",
+    "provider": "ollama",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "index_name": "my_documents"
+  }'
+
+curl -X POST "http://localhost:8070/enhanced-rag-query" \
+  -H "Content-Type: application/json" \
+  -d '{
+  "query": "How to polarize in DEMS?",
+  "model": "llama3.1:8b",
+  "provider": "ollama", 
+  "embedding_model": "all-MiniLM-L6-v2",
+  "index_name": "dems_index",
+  "use_hybrid_search": true,
+  "max_iterations": 2
+}'
+
+
+
+MODELS = [
+    {"id": 1, "model": "llama3", "provider": "ollama", "label": "demsforall/llama3"},
+    {"id": 2, "model": "mistral:instruct", "provider": "ollama", "label": "demsforall/mistral:instruct"},
+    {"id": 3, "model": "gpt-4o-mini", "provider": "openai", "label": "openai/gpt-4o-mini"},
+    {"id": 4, "model": "deepseek-r1:14b", "provider": "ollama", "label": "demsforall/deepseek-r1:14b"},
+    {"id": 5, "model": "qwen3:8b", "provider": "ollama", "label": "demsforall/qwen3:8b"}
+]
+---------------
+sudo docker exec -it 125ed493fee9 sh
+
+https://mj.gouvernement.lu/fr/le-ministere/legislation.html
