@@ -46,8 +46,13 @@ Quels sont les status des entreprises?
 
 ## Updating the local cache index
 This application contains a Qdramt embedded memory server. To make the application startup faster. The cache is build once at the application startup, then cache it for use later.
+
 - **Set the cache folder for a new search engine**
 The cache is created at config[vectore_db_cache_dir]. For a new search engine, this value can be changed to avoid conflict with another search engine in the same local machine. The class VectorStoreCacheManager from qdrant_locale_cache use used to load or create a new local cached if necessary.
+
+- **Cache updating**
+
+The cache is upadating automatically when the chuncks file in the config change.
 
 
 
@@ -224,7 +229,7 @@ curl -X POST http://localhost:8080/query \
 
 curl -X POST http://localhost:8080/query \
   -H "Content-Type: application/json" \
-  -d '{"query": "Quels sont les pouvoirs exerces par les représentants de la masse des obligataires?", "model": "gpt-oss:20b", "provider": "ollama"}' | jq
+  -d '{"query": "Article: Art. 14., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002)", "model": "gpt-oss:20b", "provider": "ollama"}' | jq
 
 
 curl -X POST http://localhost:8080/query \
