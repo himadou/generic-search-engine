@@ -460,7 +460,10 @@ async def rag_query(payload: RAGQuery):
         response_text = result["content"]
         if MARKDOWN_CONVERSION:
             response_text = markdown.markdown(response_text)
-       
+
+        #--------------------------------------------------    
+        # Post processing LLM response
+        #--------------------------------------------------
         return {
             "response":   response_text,
             "processing_time": processing_time,
