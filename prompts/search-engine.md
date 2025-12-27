@@ -1,4 +1,7 @@
-Suppose I have the following RAG snippet code: a FastApi endpoint and a LangGraph code that contain a genarate function `def generate(state: State) -> Dict`. Sometimes I want to customize the document chunks before sending them to the LLM. I also want to do some post-processing from the LLM response before sending the result to the API client. Cuurently all is done in the methode `def generate(state: State) -> Dict` that means I should change the RAG when I change a domain or I want to preprocess the retrieved document from the vector store and postprocess the LLM response.
+How about 
+
+------
+Suppose I have the following RAG snippet code: a FastApi endpoint and a LangGraph code that contains a `genarate` function `def generate(state: State) -> Dict`. Sometimes I want to customize the document chunks before sending them to the LLM. I also want to do some post-processing from the LLM response before sending the result to the API client. Cuurently all is done in the methode `def generate(state: State) -> Dict` that means I should change the RAG code when I change a domain or I want to preprocess the retrieved document from the vector store before sending them to the LLM,  and postprocess the LLM response.
 
 ```python
 

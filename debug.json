@@ -1,754 +1,788 @@
 [
   {
-    "page_content": "## Article: Art. 14., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nLes pièces justificatives, les lettres reçues et les copies des lettres envoyées doivent être conservées par ordre de date, selon un classement méthodique.",
+    "page_content": "## Article: Art. 100-11., Titre Ier: Dispositions générales, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nToute action intentée par une société dont l’acte constitutif n’a pas été publié au Recueil électronique des sociétés et associations conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi modifiée du 19 décembre 2002 concernant le registre de commerce et des sociétés ainsi que la comptabilité et les comptes annuels des entreprises, est non recevable.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_14",
-          "num": "Art. 14."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+          "num": "Art. 100-11."
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre Ier",
+          "heading": "Dispositions générales"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_14",
-      "keywords": [
-        "Succession",
-        "Société",
-        "Livres de commerce",
-        "Faillite",
-        "Communauté"
-      ],
-      "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "2eef433e-a7a2-4c5a-8598-c69ff8f5d0e6",
-      "chunking": {
-        "token_count": 39,
-        "is_single_chunk": true,
-        "chunk_rank": 1
-      },
-      "start_index": 15,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-16",
-      "_id": "34267cefa68f4445af65dace576193bc",
-      "_collection_name": "documents"
-    }
-  },
-  {
-    "page_content": "## Article: Art. 4., Livre Ier.: Du commerce en général, TITRE Ier.: Des commerçants, Acte: Code de commerce\n\nAbrogé (L. 12 décembre 1972)",
-    "metadata": {
-      "metadata": {
-        "article": {
-          "id": "art_4",
-          "num": "Art. 4."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
-        },
-        "title": {
-          "num": "TITRE Ier.",
-          "heading": "Des commerçants"
-        }
-      },
-      "hierarchy": [
-        "article",
-        "book",
-        "title"
-      ],
-      "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
-        "type": "code",
-        "country": "Luxembourg"
-      },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_4",
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
       "keywords": [],
       "references": [
         {
-          "reference_text": "L. 12 décembre 1972",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/1972/12/12/n1/jo"
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
         }
       ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "45fc3864-b164-4aeb-b60c-83ef0d6d02a5",
+      "uuid": "c20c4b2d-fd8d-40ab-a308-afb4190e4814",
       "chunking": {
-        "token_count": 12,
+        "token_count": 83,
         "is_single_chunk": true,
         "chunk_rank": 1
       },
-      "start_index": 4,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-5",
-      "_id": "2fc7bd31b05947b1a3a09161e9c13723",
+      "start_index": 14,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-15",
+      "_id": "795bd53e915c4b9ea6c65a675acbc2d5",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 7., Livre Ier.: Du commerce en général, TITRE Ier.: Des commerçants, Acte: Code de commerce\n\nAbrogé (L. 21 février 1985)",
+    "page_content": "## Article: Art. 1200-1., Titre XII: De la dissolution et de la fermeture judiciaires des sociétés commerciales, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nLes décisions judiciaires prononçant la dissolution et ordonnant la liquidation d'une société sont publiées par extrait au Recueil électronique des sociétés et associations, conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi modifiée du 19 décembre 2002 concernant le registre de commerce et des sociétés ainsi que la comptabilité et les comptes annuels des entreprises. Le tribunal peut, en outre, et en dehors des publications à faire dans les journaux imprimés au pays, en ordonner la publication par extrait dans des journaux étrangers qu'il désigne. Les publications sont faites à la diligence du ou des liquidateurs. Le tribunal peut décider que le jugement prononçant la dissolution et ordonnant la liquidation est exécutoire par provision. En cas d'absence ou d'insuffisance d'actif, constatée par le juge-commissaire, les frais et honoraires des liquidateurs qui sont arbitrés par le tribunal sont à charge de l'État et liquidés comme frais judiciaires. Les actions contre les liquidateurs se prescrivent par cinq ans à partir de la publication de la clôture de la liquidation.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_7",
-          "num": "Art. 7."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+          "num": "Art. 1200-1."
         },
         "title": {
-          "num": "TITRE Ier.",
-          "heading": "Des commerçants"
+          "num": "Titre XII",
+          "heading": "De la dissolution et de la fermeture judiciaires des sociétés commerciales"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_7",
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
       "keywords": [],
       "references": [
         {
-          "reference_text": "L. 21 février 1985",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/1985/02/21/n3/jo"
+          "reference_text": "Code de commerce",
+          "link": "https://legilux.public.lu/eli/etat/leg/code/commerce"
+        },
+        {
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
         }
       ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "6cb214a7-e434-44b2-a36b-6ce732199c5c",
+      "uuid": "00b4db40-67c9-4f1d-b64c-f1eae3683472",
       "chunking": {
-        "token_count": 12,
-        "is_single_chunk": true,
-        "chunk_rank": 1
+        "token_count": 266,
+        "is_single_chunk": false,
+        "chunk_rank": 2
       },
-      "start_index": 7,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-8",
-      "_id": "2e1d7060217d4315aa19ec6daad66278",
+      "start_index": 563,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-564",
+      "_id": "fdb0a53f154544839db2136af235783d",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 19., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nDans le cours d'une contestation, la représentation des livres peut être ordonnée par le juge, même d'office, à l'effet d'en extraire ce qui concerne le différend.",
+    "page_content": "## Article: Art. 100-10., Titre Ier: Dispositions générales, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nLes actes de société anonyme, de société par actions simplifiée, de société en commandite par actions, de société à responsabilité limitée, de société coopérative et de société civile sont publiés en entier. Les mandats authentiques ou privés annexés à ces actes ne sont soumis ni à la publication au Recueil électronique des sociétés et associations, ni au dépôt auprès du registre de commerce et des sociétés. Par dérogation au premier alinéa la publication de l'acte des sociétés civiles qui sont à considérer comme société familiale au sens de l'article III de la loi du 18 septembre 1933 ayant pour objet d'instituer la société à responsabilité limitée et d'apporter certains changements au régime légal et fiscal des sociétés commerciales et civiles, pourra se faire par un extrait à signer par les gérants, ou à leur défaut par tous les associés, et qui contiendra sous peine des sanctions établies à l'article 100-11 :\n  1. la désignation précise des associés ;\n  2. la dénomination de la société, ainsi que l'indication de son objet et celle du lieu où elle a son siège social ;\n  3. la désignation des gérants ainsi que l'indication de la nature et des limites de leurs pouvoirs ;\n  4. l'indication des valeurs fournies ou à fournir par chacun des associés avec évaluation précise des apports en nature ;\n  5. l'époque où la société doit commencer et celle où elle doit finir.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_19",
-          "num": "Art. 19."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+          "num": "Art. 100-10."
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre Ier",
+          "heading": "Dispositions générales"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_19",
-      "keywords": [
-        "Livres de commerce"
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [
+        {
+          "reference_text": "loi du 18 septembre 1933",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/1933/09/18/n1/jo"
+        }
       ],
-      "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "8cb167e8-26a8-4907-bfcb-0a911f125e7f",
+      "uuid": "ff9066db-a93d-47c2-b796-a7ffbc39e3a0",
       "chunking": {
-        "token_count": 45,
+        "token_count": 350,
         "is_single_chunk": true,
         "chunk_rank": 1
+      },
+      "start_index": 13,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-14",
+      "_id": "0842074462284823a91b8eea060b822d",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 420-6., Chapitre II: De la constitution des sociétés anonymes et des sociétés européennes (SE), Titre IV: Des sociétés anonymes et des sociétés européennes (SE), Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nCette déclaration doit :\n  1. indiquer les méthodes suivies pour la détermination du rapport d'échange proposé ;\n  2. indiquer si ces méthodes sont adéquates en l'espèce et mentionner les valeurs auxquelles chacune de ces méthodes conduit, un avis étant donné sur l'importance relative attribuée à ces méthodes dans la détermination de la valeur retenue.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "num": "Art. 420-6."
+        },
+        "chapter": {
+          "num": "Chapitre II",
+          "heading": "De la constitution des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "title": {
+          "num": "Titre IV",
+          "heading": "Des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "title",
+        "attachment"
+      ],
+      "act": {
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [
+        {
+          "reference_text": "directive (UE) 2017/1132",
+          "link": "https://legilux.public.lu/eli/dir_ue/2017/1132/jo"
+        },
+        {
+          "reference_text": "directive (UE) 2017/1132",
+          "link": "https://legilux.public.lu/eli/dir_ue/2017/1132/jo"
+        }
+      ],
+      "uuid": "b38752ba-e937-46dc-bf8f-65364f533004",
+      "chunking": {
+        "token_count": 83,
+        "is_single_chunk": false,
+        "chunk_rank": 2
+      },
+      "start_index": 71,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-72",
+      "_id": "08aadb7b30fc49ce8b5d1c37ca23c6be",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 1200-2., Titre XII: De la dissolution et de la fermeture judiciaires des sociétés commerciales, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nLe tribunal d'arrondissement siégeant en matière commerciale peut, à la requête du procureur d'État, prononcer la fermeture de tout établissement au Grand-Duché de Luxembourg d'une société étrangère qui poursuit des activités contraires à la loi pénale ou qui contrevient gravement aux dispositions du Code de commerce ou des lois régissant les sociétés commerciales, y compris en matière de droit d'établissement. La requête et les actes de procédure dans le cadre du présent article sont notifiés par la voie du greffe. Lorsque la société ne peut être touchée à son domicile légal au Grand-Duché de Luxembourg, la requête est publiée par extrait dans deux journaux imprimés au pays. Le tribunal peut, en outre, en ordonner la publication par extrait dans des journaux étrangers qu'il désigne. Les décisions judiciaires prononçant la fermeture de l'établissement d'une société étrangère sont publiées par extrait au Recueil électronique des sociétés et associations, conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi modifiée du 19 décembre 2002 concernant le registre de commerce et des sociétés ainsi que la comptabilité et les comptes annuels des entreprises. Le tribunal peut, en outre, et en dehors des publications à faire dans les journaux imprimés au pays, en ordonner la publication par extrait dans des journaux étrangers qu'il désigne. Les publications sont faites à la diligence du procureur d'État. Les jugements prononçant la fermeture de l'établissement au Grand-Duché de Luxembourg d'une société étrangère sont exécutoires par provision.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "num": "Art. 1200-2."
+        },
+        "title": {
+          "num": "Titre XII",
+          "heading": "De la dissolution et de la fermeture judiciaires des sociétés commerciales"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "title",
+        "attachment"
+      ],
+      "act": {
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [
+        {
+          "reference_text": "Code de commerce",
+          "link": "https://legilux.public.lu/eli/etat/leg/code/commerce"
+        },
+        {
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        }
+      ],
+      "uuid": "89c6fc6c-c244-49d0-b8ad-716181adcfc1",
+      "chunking": {
+        "token_count": 379,
+        "is_single_chunk": false,
+        "chunk_rank": 1
+      },
+      "start_index": 564,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-565",
+      "_id": "46824922e2e342b5819c2d6d248914fa",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 470-11., Chapitre VII: De l'émission des obligations, Titre IV: Des sociétés anonymes et des sociétés européennes (SE), Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nLes convocations sont faites dans les formes et délais prescrits par les articles 450-8 et 450-9.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "num": "Art. 470-11."
+        },
+        "chapter": {
+          "num": "Chapitre VII",
+          "heading": "De l'émission des obligations"
+        },
+        "title": {
+          "num": "Titre IV",
+          "heading": "Des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "title",
+        "attachment"
+      ],
+      "act": {
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [],
+      "uuid": "7225797e-0b24-4a27-bc85-cf0ffcfbdfda",
+      "chunking": {
+        "token_count": 24,
+        "is_single_chunk": true,
+        "chunk_rank": 1
+      },
+      "start_index": 237,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-238",
+      "_id": "00da809ea8b14f12838ae8adaadfe436",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 100-13., Titre Ier: Dispositions générales, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nCes déclarations sont déposées et publiées conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi précitée du 19 décembre 2002.\nSont déposés et publiés par mention de leur dépôt, conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi précitée du 19 décembre 2002 :\n  1. le texte intégral des statuts dans une rédaction mise à jour après chaque modification des statuts d’une société anonyme, d’une société en commandite par actions ou d’une société à responsabilité limitée ;\n  2. les comptes annuels, les comptes consolidés ainsi que tous autres documents et informations qui s’y rapportent et dont la loi prescrit la publication.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "num": "Art. 100-13."
+        },
+        "title": {
+          "num": "Titre Ier",
+          "heading": "Dispositions générales"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "title",
+        "attachment"
+      ],
+      "act": {
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [
+        {
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        },
+        {
+          "reference_text": "loi précitée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        },
+        {
+          "reference_text": "loi précitée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        },
+        {
+          "reference_text": "loi précitée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        }
+      ],
+      "uuid": "5c4f3e4f-fe7f-44c9-a366-9cca759e08b1",
+      "chunking": {
+        "token_count": 154,
+        "is_single_chunk": false,
+        "chunk_rank": 5
       },
       "start_index": 20,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-21",
-      "_id": "0e9bbbd00c594b6eb49ccecc5dc8a286",
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-21",
+      "_id": "e39bdb914ecd46f799486f6b0b37fedd",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 17., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nLes livres de commerce, régulièrement tenus, peuvent être admis par le juge pour faire preuve entre commerçants pour faits de commerce.",
+    "page_content": "## Article: Art. 600-3., Titre VI: Des sociétés en commandite par actions, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nTous les actes, factures, annonces, publications, lettres, notes de commandes et autres documents émanés des sociétés en commandite par actions doivent contenir :\n  1. la dénomination sociale ;\n  2. la mention « société en commandite par actions » reproduite lisiblement et en toutes lettres ;\n  3. l'indication précise du siège social ;\n  4. les mots « Registre de commerce et des sociétés, Luxembourg » ou les initiales « R.C.S. Luxembourg » suivis du numéro d'immatriculation. Si les pièces ci-dessus indiquées énoncent le capital social, cette énonciation tiendra compte de la diminution qu'il aurait subie, d'après les résultats des bilans successifs, et fera mention tant de la partie qui ne serait pas encore versée que de celle qui en cas d'augmentation du capital ne serait pas encore souscrite.\nTout changement du siège social est publié au Recueil électronique des sociétés et associations, par les soins de la gérance. Les sanctions prévues à l'article 462-2 sont applicables à tout agent qui interviendra pour la société dans un acte où ces prescriptions ne seraient pas respectées.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_17",
-          "num": "Art. 17."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+          "num": "Art. 600-3."
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre VI",
+          "heading": "Des sociétés en commandite par actions"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_17",
-      "keywords": [
-        "Livres de commerce"
-      ],
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
       "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "df0533a1-06b8-4ab7-8580-a23771bd46ae",
+      "uuid": "d0abb259-d6db-4ee1-b038-b875638e04e3",
       "chunking": {
-        "token_count": 31,
+        "token_count": 285,
         "is_single_chunk": true,
         "chunk_rank": 1
       },
-      "start_index": 18,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-19",
-      "_id": "f78202592f0e4500bb5bc8ca213243d7",
+      "start_index": 284,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-285",
+      "_id": "4ca8191f88f0480cb0e0b1c03467b331",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 18., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nLes livres que les entreprises faisant le commerce sont obligées de tenir, et pour lesquels elles n'ont pas observé les formalités ci-dessus prescrites ne peuvent être représentés ni faire foi en justice, au profit de celles qui les ont tenus; sans préjudice de ce qui est réglé au livre des Faillites et Banqueroutes.",
+    "page_content": "## Article: Art. 420-5., Chapitre II: De la constitution des sociétés anonymes et des sociétés européennes (SE), Titre IV: Des sociétés anonymes et des sociétés européennes (SE), Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nLe projet de constitution est publié pour chacune des sociétés promouvant l’opération conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi modifiée du 19 décembre 2002 concernant le registre de commerce et des sociétés ainsi que la comptabilité et les comptes annuels des entreprises ou selon les modalités prévues par la loi de chaque État membre en transposition de l’article 16 de la directive (UE) 2017/1132 du Parlement européen et du Conseil du 14 juin 2017 relative à certains aspects du droit des sociétés _,_ un mois au moins avant la date de la réunion de l’assemblée générale appelée à se prononcer sur le projet de constitution.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_18",
-          "num": "Art. 18."
+          "num": "Art. 420-5."
         },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+        "chapter": {
+          "num": "Chapitre II",
+          "heading": "De la constitution des sociétés anonymes et des sociétés européennes (SE)"
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre IV",
+          "heading": "Des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "chapter",
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_18",
-      "keywords": [
-        "Livres de commerce"
-      ],
-      "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "360b0629-c80c-413f-a4f4-74cf4e59ba80",
-      "chunking": {
-        "token_count": 81,
-        "is_single_chunk": true,
-        "chunk_rank": 1
-      },
-      "start_index": 19,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-20",
-      "_id": "682dc5d4e8ea4eababb01a4a4e1caf04",
-      "_collection_name": "documents"
-    }
-  },
-  {
-    "page_content": "## Article: Art. 5., Livre Ier.: Du commerce en général, TITRE Ier.: Des commerçants, Acte: Code de commerce\n\nAbrogé (L. 4 février 1974)",
-    "metadata": {
-      "metadata": {
-        "article": {
-          "id": "art_5",
-          "num": "Art. 5."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
-        },
-        "title": {
-          "num": "TITRE Ier.",
-          "heading": "Des commerçants"
-        }
-      },
-      "hierarchy": [
-        "article",
-        "book",
-        "title"
-      ],
-      "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
-        "type": "code",
-        "country": "Luxembourg"
-      },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_5",
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
       "keywords": [],
       "references": [
         {
-          "reference_text": "L. 4 février 1974",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/1974/02/04/n1/jo"
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        },
+        {
+          "reference_text": "directive (UE) 2017/1132",
+          "link": "https://legilux.public.lu/eli/dir_ue/2017/1132/jo"
         }
       ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "1bf93a0e-0241-4537-b3e6-83c686ea4c1e",
+      "uuid": "aa6f8b58-d8d2-4a89-887c-1a2279aa2629",
       "chunking": {
-        "token_count": 12,
+        "token_count": 147,
         "is_single_chunk": true,
         "chunk_rank": 1
       },
-      "start_index": 5,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-6",
-      "_id": "753d65ccc97d41aa8e47219de8287e9f",
+      "start_index": 69,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-70",
+      "_id": "e16aab69094f4ac3ba9dc96602206242",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 21., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nSi la partie aux livres de laquelle on offre d'ajouter foi, refuse de les représenter, le juge peut déférer le serment à l'autre partie.",
+    "page_content": "## Article: Art. 1500-2., Titre XV: Dispositions pénales, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nSont punis de la même peine :\n  1. ceux qui n'ont pas fait les énonciations requises par les articles 420-1, 420-15 et 420-19 dans les actes, projets d'actes de sociétés ou notices publiés au Recueil électronique des sociétés et associations ou déposés conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi modifiée du 19 décembre 2002 concernant le registre de commerce et des sociétés ainsi que la comptabilité et les comptes annuels des entreprises, dans les souscriptions, prospectus, circulaires adressées au public, dans les affiches et insertions publiés par les journaux ;\n  2. les gérants ou les administrateurs qui n'ont pas soumis à l'assemblée générale dans les six mois de la clôture de l'exercice les comptes annuels, les comptes consolidés, le rapport de gestion et l'attestation de la personne chargée du contrôle ainsi que les gérants ou les administrateurs qui n'ont pas fait publier ces documents et ce en infraction aux prescriptions respectives des articles 461-8, 710-23, 813-4, et 1770-1 de la présente loi et l'article 79 de la loi précitée du 19 décembre 2002 ;\n  3. les gérants ou les administrateurs qui n’ont pas fait publier le rapport sur les paiements effectués au profit de gouvernements ou le rapport consolidé sur les paiements effectués au profit de gouvernements et ce en infraction aux prescriptions de l’article 1760-4 de la présente loi et de l’article 72 _septies_ de la loi précitée du 19 décembre 2002 ;\n  4.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_21",
-          "num": "Art. 21."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+          "num": "Art. 1500-2."
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre XV",
+          "heading": "Dispositions pénales"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_21",
-      "keywords": [
-        "Livres de commerce"
-      ],
-      "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "4f968683-cbb1-4323-84d5-3aa1cabe69d7",
-      "chunking": {
-        "token_count": 38,
-        "is_single_chunk": true,
-        "chunk_rank": 1
-      },
-      "start_index": 22,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-23",
-      "_id": "965267536db64e78b606ab948a4c5732",
-      "_collection_name": "documents"
-    }
-  },
-  {
-    "page_content": "## Article: Art. 9., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nToute entreprise doit tenir une comptabilité appropriée à la nature et à l'étendue de ses activités en se conformant aux dispositions légales particulières qui les concernent.",
-    "metadata": {
-      "metadata": {
-        "article": {
-          "id": "art_9",
-          "num": "Art. 9."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
-        },
-        "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
-        }
-      },
-      "hierarchy": [
-        "article",
-        "book",
-        "title"
-      ],
-      "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
-        "type": "code",
-        "country": "Luxembourg"
-      },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_9",
-      "keywords": [
-        "Livres de commerce",
-        "Inventaire"
-      ],
-      "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "c8cb4454-b346-4f03-98dd-f4fcca6e2ce3",
-      "chunking": {
-        "token_count": 42,
-        "is_single_chunk": true,
-        "chunk_rank": 1
-      },
-      "start_index": 9,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-10",
-      "_id": "ac4364defabf4032882e23770be1be18",
-      "_collection_name": "documents"
-    }
-  },
-  {
-    "page_content": "## Article: Art. 6., Livre Ier.: Du commerce en général, TITRE Ier.: Des commerçants, Acte: Code de commerce\n\nAbrogé (L. 21 juillet 1992)",
-    "metadata": {
-      "metadata": {
-        "article": {
-          "id": "art_6",
-          "num": "Art. 6."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
-        },
-        "title": {
-          "num": "TITRE Ier.",
-          "heading": "Des commerçants"
-        }
-      },
-      "hierarchy": [
-        "article",
-        "book",
-        "title"
-      ],
-      "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
-        "type": "code",
-        "country": "Luxembourg"
-      },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_6",
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
       "keywords": [],
       "references": [
         {
-          "reference_text": "L. 21 juillet 1992",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/1992/07/21/n1/jo"
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
         }
       ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "ea1d6e16-4453-4016-849a-c74720e11b17",
+      "uuid": "f0cd8915-8489-45ee-bb87-63402c50cdbc",
       "chunking": {
-        "token_count": 12,
-        "is_single_chunk": true,
+        "token_count": 361,
+        "is_single_chunk": false,
         "chunk_rank": 1
       },
-      "start_index": 6,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-7",
-      "_id": "5b8d56ca8d5d4355adb76d6ae622db98",
+      "start_index": 592,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-593",
+      "_id": "87c871db036b4c9e91d6baca32fae7de",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 120 à 188., Livre Ier.: Du commerce en général, TITRE VIII.: Du gage commercial (L. 21 décembre 1994), Acte: Code de commerce\n\nAbrogés (L. 8 janvier 1962)",
+    "page_content": "## Article: Art. 1300-6., Titre XIII: Des sociétés constituées en pays étranger, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nL'obligation de publicité visée à l'article 1300-5, point 7°, ne porte que sur les documents comptables de la société tels qu'établis, contrôlés et publiés selon le droit de l'État membre dont la société relève, en conformité avec les directives 2013/34/UE du Parlement européen et du Conseil du 26 juin 2013 relative aux états financiers annuels, aux états financiers consolidés et aux rapports y afférents de certaines formes d'entreprises et 2006/43/CE du Parlement européen et du Conseil du 17 mai 2006 concernant les contrôles légaux des comptes annuels et des comptes consolidés. Les documents comptables visés à l'alinéa précédent doivent être publiés dans une des langues suivantes : français, allemand, anglais.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_120_a_188",
-          "num": "Art. 120 à 188."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+          "num": "Art. 1300-6."
         },
         "title": {
-          "num": "TITRE VIII.",
-          "heading": "Du gage commercial (L. 21 décembre 1994)"
+          "num": "Titre XIII",
+          "heading": "Des sociétés constituées en pays étranger"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_120_a_188",
-      "keywords": [
-        "Gage commercial"
-      ],
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
       "references": [
         {
-          "reference_text": "L. 8 janvier 1962",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/1962/01/08/n1/jo"
+          "reference_text": "directives 2013/34/UE",
+          "link": "https://legilux.public.lu/eli/dir_ue/2013/34/jo"
+        },
+        {
+          "reference_text": "2006/43/CE",
+          "link": "https://legilux.public.lu/eli/dir_ue/2006/43/jo"
         }
       ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "76ecf42c-2936-4364-ab11-fb26ad3d7b69",
+      "uuid": "bb5b9e61-80d2-47ea-ae3f-921f5675955a",
       "chunking": {
-        "token_count": 12,
+        "token_count": 178,
         "is_single_chunk": true,
         "chunk_rank": 1
       },
-      "start_index": 60,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-61",
-      "_id": "ca46016f9dab4283a03ed0798557b9cb",
+      "start_index": 572,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-573",
+      "_id": "41b5663fb67e45f49926c8b4841e29bb",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 20., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nEn cas que les livres dont la représentation est offerte, requise ou ordonnée, soient dans des lieux éloignés du tribunal saisi de l'affaire, les juges peuvent adresser une commission rogatoire au tribunal d'arrondissement siégeant en matière commerciale du lieu, ou déléguer un juge de paix pour en prendre connaissance, dresser un procès-verbal du contenu, et l'envoyer au tribunal saisi de l'affaire.",
+    "page_content": "## Article: Art. 430-19., Chapitre III: Des actions et de leur transmission, Titre IV: Des sociétés anonymes et des sociétés européennes (SE), Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nUne société ne peut, directement ou indirectement, avancer des fonds, accorder des prêts ou donner des sûretés en vue de l’acquisition de ses actions par un tiers qu’aux conditions suivantes :\n  1. Ces opérations ont lieu sous la responsabilité du conseil d’administration ou du directoire à de justes conditions de marché, notamment au regard des intérêts perçus par la société et des sûretés qui lui sont données en contrepartie des prêts et avances visés ci-dessus. La situation financière du tiers ou, dans le cas d’opérations faisant intervenir plusieurs parties, de chaque partie concernée doit avoir été dûment examinée.\n  2. Le conseil administration ou le directoire soumet l’opération, pour accord préalable, à l’assemblée générale, qui statue aux conditions requises pour la modification des statuts. Le conseil d’administration ou le directoire remet à l’assemblée générale un rapport écrit indiquant les motifs de l’opération, l’intérêt qu’elle présente pour la société, les conditions auxquelles elle s’effectue, les risques qu’elle comporte pour la liquidité et la solvabilité de la société, et le prix auquel le tiers est censé acquérir les actions. Ce rapport est déposé au registre de commerce et des sociétés conformément aux dispositions du titre Ier, chapitre V _bis_ de la loi modifiée du 19 décembre 2002 concernant le registre de commerce et des sociétés ainsi que la comptabilité et les comptes annuels des entreprises et fait l’objet d’une publication au Recueil électronique des sociétés et associations conformément à l’article 100-13, paragraphe 3.\n  3.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_20",
-          "num": "Art. 20."
+          "num": "Art. 430-19."
         },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+        "chapter": {
+          "num": "Chapitre III",
+          "heading": "Des actions et de leur transmission"
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre IV",
+          "heading": "Des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "chapter",
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_20",
-      "keywords": [
-        "Livres de commerce"
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
+      "references": [
+        {
+          "reference_text": "loi modifiée du 19 décembre 2002",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2002/12/19/n1/jo"
+        }
       ],
+      "uuid": "936823d9-7bd1-4ae9-abd3-88d40958b873",
+      "chunking": {
+        "token_count": 349,
+        "is_single_chunk": false,
+        "chunk_rank": 1
+      },
+      "start_index": 142,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-143",
+      "_id": "618bcb7169ea4d34b8877aea067cc510",
+      "_collection_name": "documents"
+    }
+  },
+  {
+    "page_content": "## Article: Art. 420-15., Chapitre II: De la constitution des sociétés anonymes et des sociétés européennes (SE), Titre IV: Des sociétés anonymes et des sociétés européennes (SE), Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nla cause et la consistance des avantages particuliers attribués lors de la constitution de la société à quiconque a participé à la constitution de la société ;\n  11. le cas échéant, le nombre de titres ou de parts non représentatifs du capital exprimé ainsi que les droits y attachés, notamment le droit de vote aux assemblées générales ;\n  12. dans la mesure où elles ne résultent pas de la loi, les règles qui déterminent le nombre et le mode de désignation des membres des organes chargés de la représentation à l'égard des tiers, de l'administration, de la direction, de la surveillance ou du contrôle de la société, ainsi que la répartition des compétences entre ces organes ;\n  13. la durée de la société ;\n  14. le montant, au moins approximatif, des frais, dépenses et rémunérations ou charges, sous quelque forme que ce soit, qui incombent à la société ou qui sont mis à sa charge à raison de sa constitution.",
+    "metadata": {
+      "metadata": {
+        "article": {
+          "num": "Art. 420-15."
+        },
+        "chapter": {
+          "num": "Chapitre II",
+          "heading": "De la constitution des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "title": {
+          "num": "Titre IV",
+          "heading": "Des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
+        }
+      },
+      "hierarchy": [
+        "article",
+        "chapter",
+        "title",
+        "attachment"
+      ],
+      "act": {
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
+        "type": "code",
+        "country": "Luxembourg"
+      },
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
       "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "bb6b5bdd-4249-4766-b49c-7813073daaf0",
+      "uuid": "2a352b7b-b8d6-460a-ae3b-cc0bf7f6f03f",
       "chunking": {
-        "token_count": 98,
-        "is_single_chunk": true,
-        "chunk_rank": 1
+        "token_count": 222,
+        "is_single_chunk": false,
+        "chunk_rank": 2
       },
-      "start_index": 21,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-22",
-      "_id": "475e971c67a94fcfb6e09f702c76552f",
+      "start_index": 90,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-91",
+      "_id": "a34239af24d441a39987702c16e8a27d",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 15., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nToute entreprise doit, en outre, établir une fois l'an un inventaire complet de ses avoirs et droits de toute nature et de ses dettes, obligations et engagements de toute nature. Les comptes sont, après mise en concordance avec les données de l'inventaire, synthétisés dans un état descriptif constituant les comptes annuels.",
+    "page_content": "## Article: Art. 450-9., Chapitre V: Des assemblées générales, Titre IV: Des sociétés anonymes et des sociétés européennes (SE), Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nQuand toutes les actions sont nominatives, la société peut, pour toute assemblée générale, se limiter à la communication des convocations par lettres recommandées sans préjudice d’autres moyens de communication acceptés individuellement par leurs destinataires et garantissant l’information dans un délai de huit jours au moins avant l’assemblée. Les dispositions de la loi prescrivant une publication des convocations au Recueil électronique des sociétés et associations ou dans un journal du Grand-Duché de Luxembourg ne sont, dans ce cas, pas d'application.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_15",
-          "num": "Art. 15."
+          "num": "Art. 450-9."
         },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+        "chapter": {
+          "num": "Chapitre V",
+          "heading": "Des assemblées générales"
         },
         "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
+          "num": "Titre IV",
+          "heading": "Des sociétés anonymes et des sociétés européennes (SE)"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "chapter",
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_15",
-      "keywords": [
-        "Livres de commerce"
-      ],
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
       "references": [],
-      "dateApplicability": "2015-08-01",
-      "uuid": "3fe86c0f-4199-4b8b-8980-0959f742a634",
+      "uuid": "5a19f6e4-d4b0-4250-a100-20ca94737481",
       "chunking": {
-        "token_count": 84,
+        "token_count": 121,
         "is_single_chunk": true,
         "chunk_rank": 1
       },
-      "start_index": 16,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-17",
-      "_id": "c25f8110efa744008e8a4a0ef9400286",
+      "start_index": 213,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-214",
+      "_id": "e422655b85da4787a4bd9b652da35c92",
       "_collection_name": "documents"
     }
   },
   {
-    "page_content": "## Article: Art. 112., Livre Ier.: Du commerce en général, TITRE VIII.: Du gage commercial (L. 21 décembre 1994), Acte: Code de commerce\n\nAbrogé (L. 5 août 2005)",
+    "page_content": "## Article: Art. 1021-7., Section 1re: Fusion par absorption, Chapitre II: Des fusions, Titre X: Des restructurations, Attachment: ANNEXE 1, Acte: Droit des sociétés\n\nCopie intégrale ou, s'il le désire, partielle des documents visés au paragraphe 1er peut être obtenue par tout associé sans frais et sur simple demande. Lorsqu’un associé a consenti à l’utilisation, par la société, de moyens électroniques pour la communication des informations, les copies peuvent être fournies par courrier électronique. Une société est dispensée de l’obligation de mettre à disposition les documents visés au paragraphe 1er à son siège social si, pendant une période continue commençant un mois au moins avant le jour fixé pour la réunion de l’assemblée générale appelée à se prononcer sur le projet commun de fusion et ne s’achevant pas avant la fin de cette assemblée, elle les met à disposition sur son site internet. Le paragraphe 3 ne s’applique pas si le site internet donne aux associés, pendant toute la période visée au premier alinéa du présent paragraphe, la possibilité de télécharger et d’imprimer les documents visés au paragraphe 1er. Toutefois, dans ce cas, la société doit mettre à disposition ces documents à son siège social, où ils pourront être consultés par les associés.",
     "metadata": {
       "metadata": {
         "article": {
-          "id": "art_112",
-          "num": "Art. 112."
+          "num": "Art. 1021-7."
         },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
+        "section": {
+          "num": "Section 1re",
+          "heading": "Fusion par absorption"
+        },
+        "chapter": {
+          "num": "Chapitre II",
+          "heading": "Des fusions"
         },
         "title": {
-          "num": "TITRE VIII.",
-          "heading": "Du gage commercial (L. 21 décembre 1994)"
+          "num": "Titre X",
+          "heading": "Des restructurations"
+        },
+        "attachment": {
+          "num": "Attachment",
+          "heading": "ANNEXE 1"
         }
       },
       "hierarchy": [
         "article",
-        "book",
-        "title"
+        "section",
+        "chapter",
+        "title",
+        "attachment"
       ],
       "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
+        "name": "Droit des sociétés",
+        "dateApplicability": "2017-12-19",
+        "publicationDate": "2017-12-15",
         "type": "code",
         "country": "Luxembourg"
       },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_112",
-      "keywords": [
-        "Gage commercial"
-      ],
+      "link": "https://legilux.public.lu/eli/etat/leg/rgd/2017/12/05/a1066/jo",
+      "keywords": [],
       "references": [
         {
-          "reference_text": "L. 5 août 2005",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/2005/08/05/n1/jo"
+          "reference_text": "loi modifiée du 11 janvier 2008",
+          "link": "https://legilux.public.lu/eli/etat/leg/loi/2008/01/11/n1/jo"
         }
       ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "4a0b51cb-ddf1-4018-89ed-379a263835bf",
+      "uuid": "f96e5b12-33e1-4c58-a543-fd5f1474cc79",
       "chunking": {
-        "token_count": 12,
-        "is_single_chunk": true,
-        "chunk_rank": 1
+        "token_count": 251,
+        "is_single_chunk": false,
+        "chunk_rank": 3
       },
-      "start_index": 52,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-53",
-      "_id": "2a659e962e594de79cc6f4a936030dd4",
-      "_collection_name": "documents"
-    }
-  },
-  {
-    "page_content": "## Article: Art. 12., Livre Ier.: Du commerce en général, TITRE II.: Des livres de commerce (L. 19 décembre 2002), Acte: Code de commerce\n\nLes comptes ouverts sont définis dans un plan comptable approprié à l'activité de l'entreprise. Ce plan comptable est tenu en permanence au siège de l'entreprise à la disposition de ceux qui sont concernés par lui.\n(L. 30 juillet 2013) Le contenu d’un plan comptable normalisé est arrêté par un règlement grand-ducal.",
-    "metadata": {
-      "metadata": {
-        "article": {
-          "id": "art_12",
-          "num": "Art. 12."
-        },
-        "book": {
-          "num": "Livre Ier.",
-          "heading": "Du commerce en général"
-        },
-        "title": {
-          "num": "TITRE II.",
-          "heading": "Des livres de commerce (L. 19 décembre 2002)"
-        }
-      },
-      "hierarchy": [
-        "article",
-        "book",
-        "title"
-      ],
-      "act": {
-        "name": "Code de commerce",
-        "dateApplicability": "2023-11-01",
-        "publicationDate": "2016-01-01",
-        "type": "code",
-        "country": "Luxembourg"
-      },
-      "link": "https://legilux.public.lu/eli/etat/leg/code/commerce/20231101#art_12",
-      "keywords": [
-        "Preuve",
-        "Livres de commerce"
-      ],
-      "references": [
-        {
-          "reference_text": "L. 30 juillet 2013",
-          "link": "https://legilux.public.lu/eli/etat/leg/loi/2013/07/30/n6/jo"
-        }
-      ],
-      "dateApplicability": "2015-08-01",
-      "uuid": "5e810553-b5b7-4bdb-a6b0-9ac1f15813cd",
-      "chunking": {
-        "token_count": 84,
-        "is_single_chunk": true,
-        "chunk_rank": 1
-      },
-      "start_index": 12,
-      "doc_id": "cc20231101",
-      "chunk_id": "cc20231101-13",
-      "_id": "9c55c73ce95f476480cc93540e06d34f",
+      "start_index": 469,
+      "doc_id": "cl20171219",
+      "chunk_id": "cl20171219-470",
+      "_id": "460867e23de940a0b69d1fce72991cf9",
       "_collection_name": "documents"
     }
   }

@@ -40,7 +40,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-app_config = load_config("domains/legal/config.json")
+app_config = load_config("config/config.json")
 app_config = get_embedding_vector_size(app_config)
 
 
@@ -53,7 +53,8 @@ VECTOR_SIZE = app_config["vector_size"]  # all-MiniLM-L6-v2 dimension
 MODEL_CACHE_DIR = app_config["model_cache_dir"]
 RETRIEVAL_MODE = app_config["retrieval_mode"]
 VECTOR_DB_CACHE_DIR = app_config["vectore_db_cache_dir"]
-CHUNK_DB = build_chunk_index(CHUNCK_FILE) 
+MARKDOWN_CONVERSION = app_config["markdown_conversion"]
+CHUNK_DB = build_chunk_index(CHUNCK_FILE)
 # Global state
 app_state = {
     "initialized": False,
@@ -332,19 +333,11 @@ def create_rag_graph(vector_store, chat_model):
                 return {"content": "I couldn't find relevant information to answer your question."}
             
             # Format context
-            # docs_content = "\n\n".join(
-            #     f"[Document {i+1}]: {doc.page_content}"
-            #     for i, doc in enumerate(state["context"])
-            # )
-            
-
             docs_content = "\n\n".join(
-                #f"# {app_config['llm_chunk_name']} {i+1}: \n{doc.page_content}"
-                f"# {app_config['llm_chunk_name']} {doc.metadata['chunk_id']}: \n{doc.page_content}"
+                f"[Document {i+1}]: {doc.page_content}"
                 for i, doc in enumerate(state["context"])
             )
-
-            #print(f"\n\ndocs_content: {docs_content}")
+              
                         
             # Create prompt
             prompt_input = USER_PROMPT.format(
@@ -462,17 +455,13 @@ async def rag_query(payload: RAGQuery):
      
         processing_time = time.time() - start_time
         logger.info(f"Query processed in {processing_time:.2f}s")       
-      
-        clean_text, references = extract_references(result["content"])
-        print(f"\nreferences: {references}\n")
-        print(f"\nresult['content']: {result['content']}\n")
-        print(f"\nCHUNK_DB original: {CHUNK_DB}\n")
-        final_references = generate_llm_references(references, CHUNK_DB)
-        print(f"\nfinal_references: {final_references}\n")
-        answer = clean_text + "\n\n" +  final_references
-        html = markdown.markdown(answer)
+        
+        response_text = result["content"]
+        if MARKDOWN_CONVERSION:
+            response_text = markdown.markdown(response_text)
+       
         return {
-            "response":   html,
+            "response":   response_text,
             "processing_time": processing_time,
             "documents_retrieved": len(result.get("context", []))
         }
