@@ -22,7 +22,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-app_config = load_config("domains/legal/config.json")
+app_config = load_config("config/config.json")
 # Your global settings (from environment)
 VECTOR_DB_CACHE_DIR = app_config["model_cache_dir"]
 COLLECTION_NAME = app_config["collection_name"] 

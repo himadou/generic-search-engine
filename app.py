@@ -47,6 +47,7 @@ app_config = get_embedding_vector_size(app_config)
 
 
 CHUNCK_FILE = app_config["chunck_file"]
+print(f"\n\nCHUNCK_FILE: {CHUNCK_FILE}\n\n")
 EMBEDDING_MODEL = app_config["embedding_model"]
 COLLECTION_NAME = app_config["collection_name"] 
 VECTOR_SIZE = app_config["vector_size"]  # all-MiniLM-L6-v2 dimension
