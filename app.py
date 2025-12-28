@@ -22,6 +22,8 @@ from qdrant_locale_cache import VectorStoreCacheManager
 
 import markdown
 
+from domain_logic import domain_logic
+
 from utils import ( 
   load_config,
   load_prompt_from_file,
@@ -55,6 +57,7 @@ MODEL_CACHE_DIR = app_config["model_cache_dir"]
 RETRIEVAL_MODE = app_config["retrieval_mode"]
 VECTOR_DB_CACHE_DIR = app_config["vectore_db_cache_dir"]
 MARKDOWN_CONVERSION = app_config["markdown_conversion"]
+domain_logic_config = app_config["domain"]
 CHUNK_DB = build_chunk_index(CHUNCK_FILE)
 # Global state
 app_state = {
@@ -455,15 +458,25 @@ async def rag_query(payload: RAGQuery):
         })
      
         processing_time = time.time() - start_time
-        logger.info(f"Query processed in {processing_time:.2f}s")       
+        logger.info(f"Query processed in {processing_time:.2f}s")
+
+        print(f"type result: {type(result)}") 
+
+
+        #print(f"\n\nresult: {result}\n\n")  
         
         response_text = result["content"]
+        print(f"result content: {type(response_text)}")
         if MARKDOWN_CONVERSION:
             response_text = markdown.markdown(response_text)
 
-        #--------------------------------------------------    
+        #--------------------------------------------------   
         # Post processing LLM response
         #--------------------------------------------------
+        if domain_logic_config and domain_logic_config["has_response_processing"]:
+            response_text = domain_logic[domain_logic_config["name"]]["response_processing"](response_text, payload.query)
+
+        #---------end of Post processing LLM response------   
         return {
             "response":   response_text,
             "processing_time": processing_time,

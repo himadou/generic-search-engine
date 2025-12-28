@@ -9,5 +9,6 @@
   "model_cache_dir": "/app/model_cache",
   "vectore_db_cache_dir": "/app/bmi_vectore_db_cache",
   "retrieval_mode": "hybrid",
-  "markdown_conversion": false
+  "markdown_conversion": false,
+  "domain": {"name": "bmi", "has_response_processing": true}
 }

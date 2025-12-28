@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recherche de Documents Juridiques</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8fafc;
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            color: #2d3748;
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: #64748b;
+            font-size: 1.1rem;
+        }
+
+        .query-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            color: #4a5568;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .query-input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: #f7fafc;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .query-input:focus {
+            outline: none;
+            border-color: #475569;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(71, 85, 105, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .select-input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            background: #f7fafc;
+            transition: all 0.3s ease;
+        }
+
+        .select-input:focus {
+            outline: none;
+            border-color: #475569;
+            background: white;
+        }
+
+        .search-button {
+            background: linear-gradient(135deg, #475569 0%, #334155 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .search-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(71, 85, 105, 0.3);
+        }
+
+        .search-button:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid transparent;
+            border-top: 2px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .result-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            display: none;
+            backdrop-filter: blur(10px);
+        }
+
+        .result-header {
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .result-header h2 {
+            color: #2d3748;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .result-content {
+            line-height: 1.8;
+            color: #4a5568;
+            font-size: 1rem;
+        }
+
+        .result-content h1, .result-content h2, .result-content h3 {
+            color: #2d3748;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        .result-content h1 { font-size: 1.8rem; }
+        .result-content h2 { font-size: 1.5rem; }
+        .result-content h3 { font-size: 1.3rem; }
+
+        .result-content p {
+            margin-bottom: 1rem;
+        }
+
+        .result-content ul, .result-content ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        .result-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .error-message {
+            background: #fed7d7;
+            color: #c53030;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            border-left: 4px solid #c53030;
+        }
+
+        .success-indicator {
+            background: #c6f6d5;
+            color: #276749;
+            padding: 0.75rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border-left: 4px solid #276749;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .query-card, .result-card {
+                padding: 1.5rem;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Recherche Juridique</h1>
+            <p>Interrogez la base de données des documents juridiques</p>
+        </div>
+
+        <div class="query-card">
+            <form id="queryForm">
+                <div class="form-group">
+                    <label for="query">Votre question</label>
+                    <textarea 
+                        id="query" 
+                        name="query" 
+                        class="query-input" 
+                        placeholder="Exemple: Quels sont les articles qui parlent de la fixation des critères de présentation..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-row" style="display: none;">
+                    <div class="form-group">
+                        <label for="model">Modèle</label>
+                        <select id="model" name="model" class="select-input">
+                            <option value="gpt-oss:20b">gpt-oss:20b</option>
+                            <option value="llama3.1:8b">Llama 3.1:8b</option>
+                            <option value="llama3.2">Llama 3.2</option>
+                            <option value="mixtral">Mixtral</option> gpt-4o-mini
+                            <option value="gpt-4o-mini">gpt-4o-mini</option>
+                           
+                            
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="provider">Fournisseur</label>
+                        <select id="provider" name="provider" class="select-input">
+                            <option value="ollama">Ollama</option>
+                            <option value="openai">OpenAI</option>
+                            <option value="anthropic">Anthropic</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="top_k">Nombre de résultats (top_k)</label>
+                    <input 
+                        type="number" 
+                        id="top_k" 
+                        name="top_k" 
+                        class="select-input" 
+                        list="top_k_options" 
+                        value="20"
+                        min="1"
+                        step="1"
+                    />
+                    <datalist id="top_k_options">
+                        <option value="5">
+                        <option value="10">
+                        <option value="15">
+                        <option value="20">
+                    </datalist>
+                </div>
+
+                <button type="submit" class="search-button" id="searchBtn">
+                    <span class="button-text">Rechercher</span>
+                    <div class="loading" id="loading"></div>
+                </button>
+            </form>
+        </div>
+
+        <div class="result-card" id="resultCard">
+            <div class="result-header">
+                <h2>Résultats de la recherche</h2>
+            </div>
+            <div class="result-content" id="resultContent">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('queryForm');
+        const resultCard = document.getElementById('resultCard');
+        const resultContent = document.getElementById('resultContent');
+        const searchBtn = document.getElementById('searchBtn');
+        const loading = document.getElementById('loading');
+        const buttonText = document.querySelector('.button-text');
+
+        // Convert markdown-style newlines to HTML breaks
+        function convertMarkdownToHtml(text) {
+            return text
+        //         .replace(/\\n/g, '<br>')
+        //         .replace(/\n/g, '<br>')
+        //         .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        //         .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        //         .replace(/`(.*?)`/g, '<code>$1</code>')
+        //         .replace(/^### (.*$)/gm, '<h3>$1</h3>')
+        //         .replace(/^## (.*$)/gm, '<h2>$1</h2>')
+        //         .replace(/^# (.*$)/gm, '<h1>$1</h1>');
+        // 
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Show loading state
+            searchBtn.disabled = true;
+            loading.style.display = 'block';
+            buttonText.textContent = 'Recherche en cours...';
+            resultCard.style.display = 'none';
+            
+            // Clear previous error messages
+            const existingError = document.querySelector('.error-message');
+            if (existingError) {
+                existingError.remove();
+            }
+
+            const formData = new FormData(form);
+            const topKValue = parseInt(formData.get('top_k')) || 15;
+            
+            const queryData = {
+                query: formData.get('query'),
+                model: formData.get('model'),
+                provider: formData.get('provider'),
+                top_k: topKValue
+            };
+
+            try {
+                const response = await fetch('http://localhost:8080/query', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(queryData)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                
+                // Extract the response value from the JSON object
+                const responseText = result.response || result;
+                const formattedResult = convertMarkdownToHtml(responseText);
+                
+                // Show success indicator
+                const successDiv = document.createElement('div');
+                successDiv.className = 'success-indicator';
+                successDiv.textContent = 'Recherche terminée avec succès!';
+                resultContent.innerHTML = '';
+                resultContent.appendChild(successDiv);
+                
+                // Add the formatted result
+                const contentDiv = document.createElement('div');
+                contentDiv.innerHTML = formattedResult;
+                resultContent.appendChild(contentDiv);
+                
+                // Show result card
+                resultCard.style.display = 'block';
+                resultCard.scrollIntoView({ behavior: 'smooth' });
+
+            } catch (error) {
+                console.error('Error:', error);
+                
+                // Show error message
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error-message';
+                errorDiv.innerHTML = `
+                    <strong>Erreur lors de la recherche:</strong><br>
+                    ${error.message}<br>
+                    <small>Vérifiez que le serveur est en marche sur http://localhost:8080</small>
+                `;
+                
+                form.appendChild(errorDiv);
+            } finally {
+                // Reset button state
+                searchBtn.disabled = false;
+                loading.style.display = 'none';
+                buttonText.textContent = 'Rechercher';
+            }
+        });
+
+        // Auto-resize textarea
+        const textarea = document.getElementById('query');
+        textarea.addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = this.scrollHeight + 'px';
+        });
+    </script>
+</body>
+</html>
