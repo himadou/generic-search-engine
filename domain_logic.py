@@ -5,6 +5,9 @@ import re
 import logging
 import markdown
 
+from markdown_conversion import markdown_to_html
+
+
 logging.basicConfig(level=logging.INFO)
 
 
@@ -66,7 +69,7 @@ REQUIRED_KEYS = {
     "fiabiliteDeIMC",
     "estimationRisque",
     "interpretation",
-    "conseils",
+    "propositions",
 }
 
 
@@ -88,13 +91,15 @@ def bmi_response_processing(llm_response, query):
         )
         return None
 
-    # --- Convert Markdown fields to HTML ---
-    for key in ("interpretation", "conseils"):
-        value = json_llm_response.get(key)
-        if isinstance(value, str):
-            json_llm_response[key] = markdown.markdown(value)
+    print(f"text input\n\n {json_llm_response}\n\n")
+    print(f"type interpretation: {type(json_llm_response['interpretation'])}")
+    print(f"type propositions: {type(json_llm_response['propositions'])}")
 
-    logging.info(f"ruleId={rule_id} → JSON response is valid and processed")
+    
+    # --- Convert Markdown fields to HTML ---
+    for key in ("interpretation", "propositions"):
+        value = json_llm_response.get(key)
+        json_llm_response[key] = markdown_to_html(value)
 
     return json_llm_response
 

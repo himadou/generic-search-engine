@@ -300,7 +300,7 @@
                     ></textarea>
                 </div>
 
-                <div class="form-row" style="display: none;">
+                <div class="form-row">
                     <div class="form-group">
                         <label for="model">Modèle</label>
                         <select id="model" name="model" class="select-input">
@@ -407,15 +407,15 @@
                 resultContent.appendChild(interpretationSection);
             }
 
-            // Display conseils section (HTML content)
-            if (responseData.conseils) {
-                const conseilsSection = document.createElement('div');
-                conseilsSection.className = 'result-section';
-                conseilsSection.innerHTML = `
-                    <div class="section-title">Conseils</div>
-                    <div class="section-content">${responseData.conseils}</div>
+            // Display propositions section (HTML content)
+            if (responseData.propositions) {
+                const propositionsSection = document.createElement('div');
+                propositionsSection.className = 'result-section';
+                propositionsSection.innerHTML = `
+                    <div class="section-title">propositions</div>
+                    <div class="section-content">${responseData.propositions}</div>
                 `;
-                resultContent.appendChild(conseilsSection);
+                resultContent.appendChild(propositionsSection);
             }
         }
 
