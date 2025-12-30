@@ -79,6 +79,7 @@ def bmi_response_processing(llm_response, query):
 
     try:
         json_llm_response = parse_json_from_string(llm_response)
+        json_query = parse_json_from_string(query)
     except Exception as e:
         logging.error(f"ruleId={rule_id} → failed to parse JSON: {e}")
         return None
@@ -91,15 +92,20 @@ def bmi_response_processing(llm_response, query):
         )
         return None
 
-    print(f"text input\n\n {json_llm_response}\n\n")
-    print(f"type interpretation: {type(json_llm_response['interpretation'])}")
-    print(f"type propositions: {type(json_llm_response['propositions'])}")
+    # print(f"text input\n\n {json_llm_response}\n\n")
+    # print(f"type interpretation: {type(json_llm_response['interpretation'])}")
+    # print(f"type propositions: {type(json_llm_response['propositions'])}")
 
     
     # --- Convert Markdown fields to HTML ---
     for key in ("interpretation", "propositions"):
         value = json_llm_response.get(key)
         json_llm_response[key] = markdown_to_html(value)
+    
+    json_query["sortie"] = json_llm_response
+    print(f"\n\njson_llm_response {json_llm_response}\n\n")
+    print(f"\n\n query { query}\n\n")
+    print(f"\n\n json_query { json_query}\n\n")
 
     return json_llm_response
 

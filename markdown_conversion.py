@@ -92,12 +92,6 @@ def markdown_to_html(
                 'guess_lang': True,
                 'linenums': False,
             },
-            'toc': {
-                'title': 'Table of Contents',
-                'toc_depth': '2-6',
-                'anchorlink': True,
-                'permalink': True,
-            },
             'footnotes': {
                 'UNIQUE_IDS': True,
                 'BACKLINK_TEXT': '↩',

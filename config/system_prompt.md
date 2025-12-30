@@ -144,7 +144,9 @@ Réponds uniquement par **un JSON encodé en string** contenant :
 
 * `fiabiliteDeIMC`
 * `estimationRisque`
-* `interpretation` (markdown lisible sur mobile/tablette/ordinateur)
-* `propositions` (markdown également lisible sur mobile/tablette/ordinateur)
+* `interpretation` (markdown lisible sur mobile/tablette/ordinateur). Utilises des petits paragraphes faciles à traduire en paragraph HTML, p tag. Mettre en gras les informations importantes.
+* `propositions` (markdown également lisible sur mobile/tablette/ordinateur). Les propositions sont faites en simple markdown list facile a convertir en list HTML sans le tag p. Mettre en gras les informations importantes.
+
+Faire en sorte que l'expérience de lecture soit optimale sur le mobile, tablette et ordinateur de bureau.
 
 
