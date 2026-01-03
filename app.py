@@ -299,9 +299,10 @@ SYSTEM_PROMPT = load_prompt_from_file(app_config["system_prompt_file"])
 # Pydantic models
 class RAGQuery(BaseModel):
     query: str
-    model: str = "llama3.2"
+    model: str = "gpt-oss:20b"
     provider: str = "ollama"
     top_k: int = 15
+    output: Optional[str] = None
 
 class State(Dict):
     query: str
@@ -323,7 +324,7 @@ def create_rag_graph(vector_store, chat_model):
             
             processing_time = time.time() - start_time
             logger.info(f"Retrieve documents in: {processing_time:.2f}s")             
-            save_documents_to_json(retrieved_docs, "debug.json")                       
+            #save_documents_to_json(retrieved_docs, "debug.json")                       
             return {"context": retrieved_docs}
         except Exception as e:
             logger.error(f"Retrieval failed: {e}")
@@ -474,7 +475,7 @@ async def rag_query(payload: RAGQuery):
         # Post processing LLM response
         #--------------------------------------------------
         if domain_logic_config and domain_logic_config["has_response_processing"]:
-            response_text = domain_logic[domain_logic_config["name"]]["response_processing"](response_text, payload.query)
+            response_text = domain_logic[domain_logic_config["name"]]["response_processing"](response_text, payload)
 
         #---------end of Post processing LLM response------   
         return {

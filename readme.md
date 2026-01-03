@@ -27,6 +27,9 @@ https://www.siliconflow.com/articles/en/best-open-source-LLM-for-legal-industry
 # Best practices]
 - number of document sent to the LLM: 20
 
+conda create --name rules-interpretation python=3.12
+
+
 # Local conda env
 legal-ai2 for python conda env.
 To run the local dev server start the python server
